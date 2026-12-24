@@ -1,0 +1,1714 @@
+order_country,market,order_region,shipping_mode,payment_type
+Venezuela,LATAM,South America,Standard Class,DEBIT
+Honduras,LATAM,Central America,Standard Class,DEBIT
+Brasil,LATAM,South America,Standard Class,DEBIT
+Francia,Europe,Western Europe,Standard Class,DEBIT
+Alemania,Europe,Western Europe,Standard Class,DEBIT
+Irlanda,Europe,Northern Europe,Standard Class,DEBIT
+España,Europe,Southern Europe,Standard Class,DEBIT
+Suecia,Europe,Northern Europe,Standard Class,DEBIT
+Indonesia,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+India,Pacific Asia,South Asia,Standard Class,DEBIT
+China,Pacific Asia,Eastern Asia,Standard Class,DEBIT
+Australia,Pacific Asia,Oceania,Standard Class,DEBIT
+Pakistán,Pacific Asia,South Asia,Standard Class,DEBIT
+Estados Unidos,USCA,US Center,Standard Class,DEBIT
+Estados Unidos,USCA,West of USA,Standard Class,DEBIT
+Estados Unidos,USCA,East of USA,Standard Class,DEBIT
+Estados Unidos,USCA,South of  USA,Standard Class,DEBIT
+Rusia,Europe,Eastern Europe,Standard Class,DEBIT
+Ucrania,Europe,Eastern Europe,Standard Class,DEBIT
+Senegal,Africa,West Africa,Standard Class,DEBIT
+Arabia Saudí,Pacific Asia,West Asia,Standard Class,DEBIT
+Tanzania,Africa,East Africa,Standard Class,DEBIT
+República Checa,Europe,Eastern Europe,Standard Class,DEBIT
+Nigeria,Africa,West Africa,Standard Class,DEBIT
+SudAfrica,Africa,Southern Africa,Standard Class,DEBIT
+Egipto,Africa,North Africa,Standard Class,DEBIT
+Colombia,LATAM,South America,Standard Class,DEBIT
+Cuba,LATAM,Caribbean,Standard Class,DEBIT
+Guatemala,LATAM,Central America,Standard Class,DEBIT
+México,LATAM,Central America,Standard Class,DEBIT
+El Salvador,LATAM,Central America,Standard Class,DEBIT
+Panamá,LATAM,Central America,Standard Class,DEBIT
+Países Bajos,Europe,Western Europe,Standard Class,DEBIT
+Reino Unido,Europe,Northern Europe,Standard Class,DEBIT
+Argentina,LATAM,South America,Standard Class,DEBIT
+República Dominicana,LATAM,Caribbean,Standard Class,DEBIT
+Dinamarca,Europe,Northern Europe,Standard Class,DEBIT
+Austria,Europe,Western Europe,Standard Class,DEBIT
+Italia,Europe,Southern Europe,Standard Class,DEBIT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Malasia,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Vietnam,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Nueva Zelanda,Pacific Asia,Oceania,Standard Class,DEBIT
+Canada,USCA,Canada,Standard Class,DEBIT
+Turquía,Pacific Asia,West Asia,Standard Class,DEBIT
+Kazajistán,Pacific Asia,Central Asia,Standard Class,DEBIT
+Irán,Pacific Asia,South Asia,Standard Class,DEBIT
+República Democrática del Congo,Africa,Central Africa,Standard Class,DEBIT
+Barbados,LATAM,Caribbean,Standard Class,DEBIT
+Omán,Pacific Asia,West Asia,Standard Class,DEBIT
+Turkmenistán,Pacific Asia,Central Asia,Standard Class,DEBIT
+Bélgica,Europe,Western Europe,Standard Class,DEBIT
+Suiza,Europe,Western Europe,Standard Class,DEBIT
+Filipinas,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Libia,Africa,North Africa,Standard Class,DEBIT
+Costa de Marfil,Africa,West Africa,Standard Class,DEBIT
+Ghana,Africa,West Africa,Standard Class,DEBIT
+Haití,LATAM,Caribbean,Standard Class,DEBIT
+Brasil,LATAM,South America,Same Day,DEBIT
+México,LATAM,Central America,Second Class,DEBIT
+Guatemala,LATAM,Central America,Second Class,DEBIT
+Brasil,LATAM,South America,Second Class,DEBIT
+Alemania,Europe,Western Europe,Same Day,DEBIT
+Francia,Europe,Western Europe,Same Day,DEBIT
+Reino Unido,Europe,Northern Europe,Second Class,DEBIT
+Francia,Europe,Western Europe,Second Class,DEBIT
+India,Pacific Asia,South Asia,Same Day,DEBIT
+Indonesia,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Estados Unidos,USCA,South of  USA,Second Class,DEBIT
+Estados Unidos,USCA,West of USA,Second Class,DEBIT
+Estados Unidos,USCA,South of  USA,Same Day,DEBIT
+Estados Unidos,USCA,East of USA,Same Day,DEBIT
+Canada,USCA,Canada,Same Day,DEBIT
+Kazajistán,Pacific Asia,Central Asia,Same Day,DEBIT
+Bielorrusia,Europe,Eastern Europe,Same Day,DEBIT
+Chile,LATAM,South America,Second Class,DEBIT
+Panamá,LATAM,Central America,Same Day,DEBIT
+Colombia,LATAM,South America,Same Day,DEBIT
+Venezuela,LATAM,South America,Second Class,DEBIT
+Haití,LATAM,Caribbean,Same Day,DEBIT
+El Salvador,LATAM,Central America,Second Class,DEBIT
+Cuba,LATAM,Caribbean,Second Class,DEBIT
+Colombia,LATAM,South America,Second Class,DEBIT
+Bélgica,Europe,Western Europe,Second Class,DEBIT
+Suecia,Europe,Northern Europe,Second Class,DEBIT
+India,Pacific Asia,South Asia,Second Class,DEBIT
+Australia,Pacific Asia,Oceania,Second Class,DEBIT
+China,Pacific Asia,Eastern Asia,Second Class,DEBIT
+Indonesia,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Estados Unidos,USCA,East of USA,Second Class,DEBIT
+Estados Unidos,USCA,US Center,Second Class,DEBIT
+Costa de Marfil,Africa,West Africa,Second Class,DEBIT
+Uganda,Africa,East Africa,Second Class,DEBIT
+Siria,Pacific Asia,West Asia,Second Class,DEBIT
+Angola,Africa,Central Africa,Second Class,DEBIT
+Nigeria,Africa,West Africa,Second Class,DEBIT
+Rusia,Europe,Eastern Europe,Second Class,DEBIT
+Haití,LATAM,Caribbean,Second Class,DEBIT
+Nicaragua,LATAM,Central America,Second Class,DEBIT
+República Dominicana,LATAM,Caribbean,Second Class,DEBIT
+Alemania,Europe,Western Europe,Second Class,DEBIT
+Guatemala,LATAM,Central America,Same Day,DEBIT
+República Dominicana,LATAM,Caribbean,First Class,DEBIT
+México,LATAM,Central America,First Class,DEBIT
+Guatemala,LATAM,Central America,First Class,DEBIT
+México,LATAM,Central America,Same Day,DEBIT
+Brasil,LATAM,South America,First Class,DEBIT
+Cuba,LATAM,Caribbean,First Class,DEBIT
+Alemania,Europe,Western Europe,First Class,DEBIT
+Bélgica,Europe,Western Europe,Same Day,DEBIT
+Francia,Europe,Western Europe,First Class,DEBIT
+Italia,Europe,Southern Europe,First Class,DEBIT
+Noruega,Europe,Northern Europe,First Class,DEBIT
+Países Bajos,Europe,Western Europe,First Class,DEBIT
+Reino Unido,Europe,Northern Europe,First Class,DEBIT
+Pakistán,Pacific Asia,South Asia,First Class,DEBIT
+Singapur,Pacific Asia,Southeast Asia,First Class,DEBIT
+India,Pacific Asia,South Asia,First Class,DEBIT
+Australia,Pacific Asia,Oceania,First Class,DEBIT
+Indonesia,Pacific Asia,Southeast Asia,First Class,DEBIT
+Estados Unidos,USCA,US Center,First Class,DEBIT
+Estados Unidos,USCA,West of USA,First Class,DEBIT
+Estados Unidos,USCA,West of USA,Same Day,DEBIT
+Estados Unidos,USCA,South of  USA,First Class,DEBIT
+Ucrania,Europe,Eastern Europe,Second Class,DEBIT
+Marruecos,Africa,North Africa,First Class,DEBIT
+Zambia,Africa,East Africa,Second Class,DEBIT
+Ucrania,Europe,Eastern Europe,First Class,DEBIT
+Turquía,Pacific Asia,West Asia,Same Day,DEBIT
+Kirguistán,Pacific Asia,Central Asia,First Class,DEBIT
+Panamá,LATAM,Central America,Second Class,DEBIT
+Ecuador,LATAM,South America,First Class,DEBIT
+El Salvador,LATAM,Central America,First Class,DEBIT
+Italia,Europe,Southern Europe,Second Class,DEBIT
+Austria,Europe,Western Europe,Same Day,DEBIT
+El Salvador,LATAM,Central America,Same Day,PAYMENT
+Guatemala,LATAM,Central America,Second Class,PAYMENT
+Estados Unidos,USCA,US Center,Same Day,PAYMENT
+Estados Unidos,USCA,East of USA,Same Day,PAYMENT
+Brasil,LATAM,South America,Same Day,PAYMENT
+Brasil,LATAM,South America,Second Class,PAYMENT
+El Salvador,LATAM,Central America,Second Class,PAYMENT
+España,Europe,Southern Europe,Second Class,PAYMENT
+Alemania,Europe,Western Europe,Second Class,PAYMENT
+México,LATAM,Central America,Standard Class,PAYMENT
+Brasil,LATAM,South America,Standard Class,PAYMENT
+Francia,Europe,Western Europe,Standard Class,PAYMENT
+Reino Unido,Europe,Northern Europe,Standard Class,PAYMENT
+Austria,Europe,Western Europe,Standard Class,PAYMENT
+Indonesia,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Australia,Pacific Asia,Oceania,Standard Class,PAYMENT
+India,Pacific Asia,South Asia,Standard Class,PAYMENT
+China,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Nueva Zelanda,Pacific Asia,Oceania,Standard Class,PAYMENT
+Estados Unidos,USCA,US Center,Standard Class,PAYMENT
+Turquía,Pacific Asia,West Asia,Standard Class,PAYMENT
+Arabia Saudí,Pacific Asia,West Asia,Standard Class,PAYMENT
+Zambia,Africa,East Africa,Standard Class,PAYMENT
+Argelia,Africa,North Africa,Standard Class,PAYMENT
+Honduras,LATAM,Central America,Standard Class,PAYMENT
+Venezuela,LATAM,South America,Standard Class,PAYMENT
+Alemania,Europe,Western Europe,Standard Class,PAYMENT
+El Salvador,LATAM,Central America,Standard Class,PAYMENT
+Cuba,LATAM,Caribbean,Standard Class,PAYMENT
+Trinidad y Tobago,LATAM,Caribbean,Standard Class,PAYMENT
+Argentina,LATAM,South America,Standard Class,PAYMENT
+República Dominicana,LATAM,Caribbean,Standard Class,PAYMENT
+España,Europe,Southern Europe,Standard Class,PAYMENT
+Noruega,Europe,Northern Europe,Standard Class,PAYMENT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Pakistán,Pacific Asia,South Asia,Standard Class,PAYMENT
+Vietnam,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Estados Unidos,USCA,West of USA,Standard Class,PAYMENT
+Estados Unidos,USCA,East of USA,Standard Class,PAYMENT
+Nigeria,Africa,West Africa,Standard Class,PAYMENT
+Irán,Pacific Asia,South Asia,Standard Class,PAYMENT
+Canada,USCA,Canada,Standard Class,PAYMENT
+Ucrania,Europe,Eastern Europe,Standard Class,PAYMENT
+Togo,Africa,West Africa,Standard Class,PAYMENT
+Irak,Pacific Asia,West Asia,Standard Class,PAYMENT
+Zimbabue,Africa,East Africa,Standard Class,PAYMENT
+Rumania,Europe,Eastern Europe,Standard Class,PAYMENT
+Guatemala,LATAM,Central America,Standard Class,PAYMENT
+Honduras,LATAM,Central America,Second Class,PAYMENT
+México,LATAM,Central America,Second Class,PAYMENT
+Países Bajos,Europe,Western Europe,Second Class,PAYMENT
+Países Bajos,Europe,Western Europe,Standard Class,PAYMENT
+Suecia,Europe,Northern Europe,Standard Class,PAYMENT
+Tailandia,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Japón,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Filipinas,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Indonesia,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+India,Pacific Asia,South Asia,Second Class,PAYMENT
+China,Pacific Asia,Eastern Asia,Second Class,PAYMENT
+Estados Unidos,USCA,US Center,Second Class,PAYMENT
+Estados Unidos,USCA,East of USA,Second Class,PAYMENT
+Estados Unidos,USCA,South of  USA,Second Class,PAYMENT
+Estados Unidos,USCA,West of USA,Second Class,PAYMENT
+Israel,Pacific Asia,West Asia,Second Class,PAYMENT
+Hungría,Europe,Eastern Europe,Standard Class,PAYMENT
+Mozambique,Africa,East Africa,Second Class,PAYMENT
+República Democrática del Congo,Africa,Central Africa,Second Class,PAYMENT
+Irán,Pacific Asia,South Asia,Second Class,PAYMENT
+Nicaragua,LATAM,Central America,Second Class,PAYMENT
+Nicaragua,LATAM,Central America,Standard Class,PAYMENT
+Argentina,LATAM,South America,Second Class,PAYMENT
+Barbados,LATAM,Caribbean,Second Class,PAYMENT
+Panamá,LATAM,Central America,Second Class,PAYMENT
+Francia,Europe,Western Europe,Second Class,PAYMENT
+Italia,Europe,Southern Europe,Second Class,PAYMENT
+Austria,Europe,Western Europe,Second Class,PAYMENT
+Italia,Europe,Southern Europe,Standard Class,PAYMENT
+Irlanda,Europe,Northern Europe,Standard Class,PAYMENT
+México,LATAM,Central America,First Class,PAYMENT
+República Dominicana,LATAM,Caribbean,Second Class,PAYMENT
+Guatemala,LATAM,Central America,First Class,PAYMENT
+El Salvador,LATAM,Central America,First Class,PAYMENT
+Panamá,LATAM,Central America,First Class,PAYMENT
+Panamá,LATAM,Central America,Standard Class,PAYMENT
+Uruguay,LATAM,South America,First Class,PAYMENT
+República Dominicana,LATAM,Caribbean,First Class,PAYMENT
+Alemania,Europe,Western Europe,First Class,PAYMENT
+Francia,Europe,Western Europe,First Class,PAYMENT
+Reino Unido,Europe,Northern Europe,First Class,PAYMENT
+España,Europe,Southern Europe,First Class,PAYMENT
+Australia,Pacific Asia,Oceania,Second Class,PAYMENT
+Indonesia,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Australia,Pacific Asia,Oceania,First Class,PAYMENT
+Australia,Pacific Asia,Oceania,Same Day,PAYMENT
+India,Pacific Asia,South Asia,First Class,PAYMENT
+Corea del Sur,Pacific Asia,Eastern Asia,Second Class,PAYMENT
+Estados Unidos,USCA,East of USA,First Class,PAYMENT
+Estados Unidos,USCA,West of USA,Same Day,PAYMENT
+Estados Unidos,USCA,South of  USA,First Class,PAYMENT
+Estados Unidos,USCA,South of  USA,Standard Class,PAYMENT
+Estados Unidos,USCA,US Center,First Class,PAYMENT
+República Democrática del Congo,Africa,Central Africa,First Class,PAYMENT
+Costa de Marfil,Africa,West Africa,Second Class,PAYMENT
+Canada,USCA,Canada,First Class,PAYMENT
+Zimbabue,Africa,East Africa,First Class,PAYMENT
+Nigeria,Africa,West Africa,Same Day,PAYMENT
+Somalia,Africa,East Africa,Standard Class,PAYMENT
+Turquía,Pacific Asia,West Asia,First Class,PAYMENT
+Zimbabue,Africa,East Africa,Second Class,PAYMENT
+Colombia,LATAM,South America,First Class,PAYMENT
+Cuba,LATAM,Caribbean,Same Day,PAYMENT
+Honduras,LATAM,Central America,Same Day,PAYMENT
+Argentina,LATAM,South America,Same Day,PAYMENT
+España,Europe,Southern Europe,Same Day,PAYMENT
+Italia,Europe,Southern Europe,First Class,PAYMENT
+Brasil,LATAM,South America,Standard Class,TRANSFER
+Panamá,LATAM,Central America,Standard Class,CASH
+El Salvador,LATAM,Central America,First Class,TRANSFER
+México,LATAM,Central America,Second Class,TRANSFER
+Honduras,LATAM,Central America,First Class,TRANSFER
+Bolivia,LATAM,South America,Standard Class,TRANSFER
+Honduras,LATAM,Central America,Standard Class,CASH
+Costa Rica,LATAM,Central America,First Class,DEBIT
+México,LATAM,Central America,Standard Class,TRANSFER
+Ecuador,LATAM,South America,First Class,TRANSFER
+República Dominicana,LATAM,Caribbean,Standard Class,TRANSFER
+Cuba,LATAM,Caribbean,Same Day,TRANSFER
+Haití,LATAM,Caribbean,Second Class,TRANSFER
+Argentina,LATAM,South America,Standard Class,CASH
+Uruguay,LATAM,South America,Standard Class,TRANSFER
+Barbados,LATAM,Caribbean,Standard Class,CASH
+México,LATAM,Central America,Second Class,CASH
+México,LATAM,Central America,Standard Class,CASH
+Haití,LATAM,Caribbean,Standard Class,CASH
+Guatemala,LATAM,Central America,Second Class,TRANSFER
+Honduras,LATAM,Central America,Standard Class,TRANSFER
+Nicaragua,LATAM,Central America,First Class,TRANSFER
+Brasil,LATAM,South America,Standard Class,CASH
+Nicaragua,LATAM,Central America,Standard Class,DEBIT
+Argentina,LATAM,South America,First Class,TRANSFER
+El Salvador,LATAM,Central America,Standard Class,TRANSFER
+Cuba,LATAM,Caribbean,Standard Class,TRANSFER
+Brasil,LATAM,South America,Second Class,CASH
+Panamá,LATAM,Central America,First Class,TRANSFER
+México,LATAM,Central America,First Class,TRANSFER
+Nicaragua,LATAM,Central America,Second Class,TRANSFER
+Chile,LATAM,South America,Standard Class,TRANSFER
+Panamá,LATAM,Central America,Standard Class,TRANSFER
+México,LATAM,Central America,First Class,CASH
+Perú,LATAM,South America,Same Day,TRANSFER
+Guatemala,LATAM,Central America,Standard Class,CASH
+Honduras,LATAM,Central America,Second Class,TRANSFER
+Cuba,LATAM,Caribbean,Standard Class,CASH
+Nicaragua,LATAM,Central America,Standard Class,TRANSFER
+República Dominicana,LATAM,Caribbean,Second Class,TRANSFER
+Nicaragua,LATAM,Central America,Standard Class,CASH
+México,LATAM,Central America,Same Day,CASH
+Haití,LATAM,Caribbean,Standard Class,TRANSFER
+Argentina,LATAM,South America,Standard Class,TRANSFER
+Brasil,LATAM,South America,First Class,TRANSFER
+Brasil,LATAM,South America,First Class,CASH
+Brasil,LATAM,South America,Second Class,TRANSFER
+Francia,Europe,Western Europe,Standard Class,TRANSFER
+Francia,Europe,Western Europe,First Class,TRANSFER
+Alemania,Europe,Western Europe,Standard Class,TRANSFER
+Países Bajos,Europe,Western Europe,Second Class,TRANSFER
+España,Europe,Southern Europe,Standard Class,TRANSFER
+Italia,Europe,Southern Europe,Second Class,CASH
+Reino Unido,Europe,Northern Europe,Second Class,CASH
+Reino Unido,Europe,Northern Europe,Same Day,TRANSFER
+Italia,Europe,Southern Europe,Standard Class,TRANSFER
+Reino Unido,Europe,Northern Europe,Same Day,CASH
+Reino Unido,Europe,Northern Europe,Standard Class,TRANSFER
+España,Europe,Southern Europe,First Class,DEBIT
+Portugal,Europe,Southern Europe,First Class,DEBIT
+Finlandia,Europe,Northern Europe,Standard Class,TRANSFER
+Suecia,Europe,Northern Europe,Same Day,DEBIT
+Reino Unido,Europe,Northern Europe,Second Class,TRANSFER
+Bélgica,Europe,Western Europe,First Class,CASH
+Suecia,Europe,Northern Europe,Standard Class,CASH
+Irlanda,Europe,Northern Europe,Second Class,TRANSFER
+Bélgica,Europe,Western Europe,Standard Class,CASH
+Francia,Europe,Western Europe,Second Class,CASH
+Reino Unido,Europe,Northern Europe,Standard Class,CASH
+Reino Unido,Europe,Northern Europe,First Class,CASH
+España,Europe,Southern Europe,First Class,TRANSFER
+Italia,Europe,Southern Europe,Standard Class,CASH
+Alemania,Europe,Western Europe,Second Class,TRANSFER
+Portugal,Europe,Southern Europe,Standard Class,CASH
+Portugal,Europe,Southern Europe,Second Class,CASH
+Reino Unido,Europe,Northern Europe,First Class,TRANSFER
+Noruega,Europe,Northern Europe,Standard Class,DEBIT
+Francia,Europe,Western Europe,Second Class,TRANSFER
+Australia,Pacific Asia,Oceania,Standard Class,TRANSFER
+Afganistán,Pacific Asia,South Asia,Standard Class,DEBIT
+China,Pacific Asia,Eastern Asia,Standard Class,CASH
+Malasia,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Japón,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Australia,Pacific Asia,Oceania,Second Class,CASH
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Standard Class,CASH
+Tailandia,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Australia,Pacific Asia,Oceania,Standard Class,CASH
+India,Pacific Asia,South Asia,Second Class,TRANSFER
+Filipinas,Pacific Asia,Southeast Asia,Standard Class,CASH
+Australia,Pacific Asia,Oceania,First Class,TRANSFER
+China,Pacific Asia,Eastern Asia,First Class,CASH
+India,Pacific Asia,South Asia,Standard Class,CASH
+China,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Japón,Pacific Asia,Eastern Asia,Standard Class,DEBIT
+Indonesia,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+India,Pacific Asia,South Asia,First Class,TRANSFER
+Indonesia,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Singapur,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+China,Pacific Asia,Eastern Asia,First Class,TRANSFER
+China,Pacific Asia,Eastern Asia,Same Day,CASH
+Corea del Sur,Pacific Asia,Eastern Asia,Standard Class,DEBIT
+China,Pacific Asia,Eastern Asia,Second Class,TRANSFER
+India,Pacific Asia,South Asia,Standard Class,TRANSFER
+Australia,Pacific Asia,Oceania,Same Day,TRANSFER
+Corea del Sur,Pacific Asia,Eastern Asia,Second Class,CASH
+Malasia,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Malasia,Pacific Asia,Southeast Asia,Second Class,CASH
+Filipinas,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Australia,Pacific Asia,Oceania,Second Class,TRANSFER
+Pakistán,Pacific Asia,South Asia,Same Day,CASH
+Australia,Pacific Asia,Oceania,Same Day,CASH
+Tailandia,Pacific Asia,Southeast Asia,First Class,DEBIT
+Bangladés,Pacific Asia,South Asia,First Class,TRANSFER
+Nueva Zelanda,Pacific Asia,Oceania,Standard Class,CASH
+Nueva Zelanda,Pacific Asia,Oceania,Second Class,CASH
+Estados Unidos,USCA,US Center,Standard Class,CASH
+Estados Unidos,USCA,East of USA,Second Class,CASH
+Estados Unidos,USCA,West of USA,Standard Class,TRANSFER
+Estados Unidos,USCA,East of USA,First Class,CASH
+Estados Unidos,USCA,US Center,Standard Class,TRANSFER
+Estados Unidos,USCA,US Center,First Class,CASH
+Estados Unidos,USCA,South of  USA,Second Class,CASH
+Estados Unidos,USCA,South of  USA,Same Day,TRANSFER
+Estados Unidos,USCA,South of  USA,Standard Class,TRANSFER
+Estados Unidos,USCA,East of USA,First Class,TRANSFER
+Estados Unidos,USCA,West of USA,Second Class,TRANSFER
+Estados Unidos,USCA,West of USA,Standard Class,CASH
+Estados Unidos,USCA,South of  USA,Standard Class,CASH
+Estados Unidos,USCA,US Center,Second Class,TRANSFER
+Estados Unidos,USCA,West of USA,First Class,PAYMENT
+Estados Unidos,USCA,West of USA,Same Day,TRANSFER
+Estados Unidos,USCA,West of USA,First Class,TRANSFER
+Estados Unidos,USCA,East of USA,Standard Class,CASH
+Estados Unidos,USCA,East of USA,Same Day,TRANSFER
+Estados Unidos,USCA,South of  USA,Second Class,TRANSFER
+Estados Unidos,USCA,East of USA,Same Day,CASH
+Estados Unidos,USCA,East of USA,Standard Class,TRANSFER
+Estados Unidos,USCA,East of USA,Second Class,TRANSFER
+Estados Unidos,USCA,US Center,First Class,TRANSFER
+Rusia,Europe,Eastern Europe,First Class,CASH
+Turquía,Pacific Asia,West Asia,Standard Class,CASH
+Irak,Pacific Asia,West Asia,Second Class,TRANSFER
+Egipto,Africa,North Africa,Standard Class,TRANSFER
+Eslovenia,Europe,Southern Europe,Second Class,CASH
+Benín,Africa,West Africa,First Class,DEBIT
+Turquía,Pacific Asia,West Asia,Standard Class,TRANSFER
+Irak,Pacific Asia,West Asia,Standard Class,TRANSFER
+Tanzania,Africa,East Africa,Standard Class,TRANSFER
+Turquía,Pacific Asia,West Asia,Second Class,CASH
+Polonia,Europe,Eastern Europe,First Class,DEBIT
+Irán,Pacific Asia,South Asia,Second Class,TRANSFER
+Ucrania,Europe,Eastern Europe,Standard Class,CASH
+Turquía,Pacific Asia,West Asia,First Class,CASH
+SudAfrica,Africa,Southern Africa,First Class,TRANSFER
+Egipto,Africa,North Africa,Standard Class,CASH
+Somalia,Africa,East Africa,Standard Class,TRANSFER
+Canada,USCA,Canada,Standard Class,TRANSFER
+Benín,Africa,West Africa,Standard Class,TRANSFER
+Irán,Pacific Asia,South Asia,Standard Class,TRANSFER
+Egipto,Africa,North Africa,Second Class,TRANSFER
+Ghana,Africa,West Africa,Standard Class,TRANSFER
+Rumania,Europe,Eastern Europe,Second Class,TRANSFER
+Mali,Africa,West Africa,Standard Class,TRANSFER
+Ucrania,Europe,Eastern Europe,Second Class,TRANSFER
+Sudán,Africa,North Africa,Second Class,TRANSFER
+Kirguistán,Pacific Asia,Central Asia,Standard Class,CASH
+Jordania,Pacific Asia,West Asia,Second Class,DEBIT
+Rusia,Europe,Eastern Europe,Standard Class,TRANSFER
+Marruecos,Africa,North Africa,Standard Class,TRANSFER
+Baréin,Pacific Asia,West Asia,Standard Class,TRANSFER
+Zimbabue,Africa,East Africa,First Class,TRANSFER
+Nigeria,Africa,West Africa,Standard Class,TRANSFER
+Croacia,Europe,Southern Europe,Standard Class,CASH
+Austria,Europe,Western Europe,Standard Class,TRANSFER
+Israel,Pacific Asia,West Asia,First Class,DEBIT
+Jordania,Pacific Asia,West Asia,Standard Class,TRANSFER
+Angola,Africa,Central Africa,First Class,CASH
+Canada,USCA,Canada,Standard Class,CASH
+Turquía,Pacific Asia,West Asia,Same Day,TRANSFER
+Turquía,Pacific Asia,West Asia,Second Class,TRANSFER
+Irak,Pacific Asia,West Asia,First Class,TRANSFER
+Nigeria,Africa,West Africa,Second Class,TRANSFER
+Yemen,Pacific Asia,West Asia,Standard Class,TRANSFER
+Ucrania,Europe,Eastern Europe,Standard Class,TRANSFER
+República Democrática del Congo,Africa,Central Africa,Standard Class,TRANSFER
+Rusia,Europe,Eastern Europe,Second Class,CASH
+Moldavia,Europe,Eastern Europe,Standard Class,CASH
+Irak,Pacific Asia,West Asia,Standard Class,CASH
+Tanzania,Africa,East Africa,Standard Class,PAYMENT
+Marruecos,Africa,North Africa,Same Day,TRANSFER
+Argelia,Africa,North Africa,Standard Class,CASH
+Colombia,LATAM,South America,Same Day,TRANSFER
+República Dominicana,LATAM,Caribbean,Standard Class,CASH
+Ecuador,LATAM,South America,Standard Class,TRANSFER
+Colombia,LATAM,South America,Standard Class,TRANSFER
+El Salvador,LATAM,Central America,Second Class,TRANSFER
+Cuba,LATAM,Caribbean,Second Class,CASH
+Cuba,LATAM,Caribbean,Second Class,TRANSFER
+Guatemala,LATAM,Central America,Standard Class,TRANSFER
+Martinica,LATAM,Caribbean,Second Class,CASH
+Haití,LATAM,Caribbean,Second Class,CASH
+Chile,LATAM,South America,Second Class,CASH
+Cuba,LATAM,Caribbean,First Class,TRANSFER
+México,LATAM,Central America,Same Day,TRANSFER
+España,Europe,Southern Europe,Second Class,DEBIT
+Francia,Europe,Western Europe,Standard Class,CASH
+Noruega,Europe,Northern Europe,Second Class,CASH
+Alemania,Europe,Western Europe,First Class,TRANSFER
+Italia,Europe,Southern Europe,First Class,TRANSFER
+Noruega,Europe,Northern Europe,Standard Class,TRANSFER
+Portugal,Europe,Southern Europe,Standard Class,TRANSFER
+Francia,Europe,Western Europe,Same Day,CASH
+España,Europe,Southern Europe,Second Class,CASH
+Alemania,Europe,Western Europe,Standard Class,CASH
+Alemania,Europe,Western Europe,Same Day,TRANSFER
+Francia,Europe,Western Europe,Same Day,TRANSFER
+Austria,Europe,Western Europe,First Class,TRANSFER
+Panamá,LATAM,Central America,Same Day,PAYMENT
+Suiza,Europe,Western Europe,Standard Class,PAYMENT
+Pakistán,Pacific Asia,South Asia,Same Day,PAYMENT
+Filipinas,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Irak,Pacific Asia,West Asia,Same Day,PAYMENT
+Turquía,Pacific Asia,West Asia,Same Day,PAYMENT
+Rusia,Europe,Eastern Europe,Standard Class,PAYMENT
+Arabia Saudí,Pacific Asia,West Asia,Second Class,PAYMENT
+Turquía,Pacific Asia,West Asia,Second Class,PAYMENT
+Cuba,LATAM,Caribbean,Second Class,PAYMENT
+Suecia,Europe,Northern Europe,Second Class,PAYMENT
+Reino Unido,Europe,Northern Europe,Second Class,PAYMENT
+Dinamarca,Europe,Northern Europe,Standard Class,PAYMENT
+Perú,LATAM,South America,Standard Class,PAYMENT
+Singapur,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Vietnam,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Nueva Zelanda,Pacific Asia,Oceania,Second Class,PAYMENT
+Israel,Pacific Asia,West Asia,Standard Class,PAYMENT
+Bielorrusia,Europe,Eastern Europe,Second Class,PAYMENT
+República Democrática del Congo,Africa,Central Africa,Standard Class,PAYMENT
+Egipto,Africa,North Africa,Second Class,PAYMENT
+Honduras,LATAM,Central America,First Class,PAYMENT
+China,Pacific Asia,Eastern Asia,Same Day,PAYMENT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,First Class,PAYMENT
+China,Pacific Asia,Eastern Asia,First Class,PAYMENT
+Malasia,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Estados Unidos,USCA,South of  USA,Same Day,PAYMENT
+Israel,Pacific Asia,West Asia,First Class,PAYMENT
+SudAfrica,Africa,Southern Africa,Second Class,PAYMENT
+Kenia,Africa,East Africa,First Class,PAYMENT
+Rusia,Europe,Eastern Europe,First Class,PAYMENT
+Venezuela,LATAM,South America,First Class,PAYMENT
+Italia,Europe,Southern Europe,Same Day,PAYMENT
+El Salvador,LATAM,Central America,Same Day,DEBIT
+Honduras,LATAM,Central America,Same Day,DEBIT
+España,Europe,Southern Europe,Same Day,DEBIT
+Italia,Europe,Southern Europe,Same Day,DEBIT
+Reino Unido,Europe,Northern Europe,Same Day,DEBIT
+Australia,Pacific Asia,Oceania,Same Day,DEBIT
+China,Pacific Asia,Eastern Asia,Same Day,DEBIT
+SudAfrica,Africa,Southern Africa,Same Day,DEBIT
+Madagascar,Africa,East Africa,Same Day,DEBIT
+Camerún,Africa,Central Africa,Same Day,DEBIT
+Honduras,LATAM,Central America,Second Class,DEBIT
+Corea del Sur,Pacific Asia,Eastern Asia,Second Class,DEBIT
+Singapur,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Nueva Zelanda,Pacific Asia,Oceania,Second Class,DEBIT
+Arabia Saudí,Pacific Asia,West Asia,Second Class,DEBIT
+Turquía,Pacific Asia,West Asia,Second Class,DEBIT
+Israel,Pacific Asia,West Asia,Second Class,DEBIT
+Jamaica,LATAM,Caribbean,Second Class,DEBIT
+Finlandia,Europe,Northern Europe,Second Class,DEBIT
+Malasia,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Bangladés,Pacific Asia,South Asia,Second Class,DEBIT
+Marruecos,Africa,North Africa,Second Class,DEBIT
+Kazajistán,Pacific Asia,Central Asia,Second Class,DEBIT
+Níger,Africa,West Africa,Second Class,DEBIT
+Irán,Pacific Asia,South Asia,Second Class,DEBIT
+Kenia,Africa,East Africa,Second Class,DEBIT
+Irak,Pacific Asia,West Asia,Second Class,DEBIT
+Sudán,Africa,North Africa,Second Class,DEBIT
+Ghana,Africa,West Africa,Second Class,DEBIT
+Canada,USCA,Canada,Second Class,DEBIT
+Egipto,Africa,North Africa,Second Class,DEBIT
+Qatar,Pacific Asia,West Asia,Second Class,DEBIT
+Ecuador,LATAM,South America,Second Class,DEBIT
+Austria,Europe,Western Europe,Second Class,DEBIT
+Países Bajos,Europe,Western Europe,Second Class,DEBIT
+Suiza,Europe,Western Europe,Second Class,DEBIT
+Bolivia,LATAM,South America,Second Class,DEBIT
+Argentina,LATAM,South America,Same Day,DEBIT
+Argentina,LATAM,South America,Second Class,DEBIT
+Cuba,LATAM,Caribbean,Same Day,DEBIT
+Filipinas,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Papúa Nueva Guinea,Pacific Asia,Oceania,Second Class,DEBIT
+Somalia,Africa,East Africa,Second Class,DEBIT
+Polonia,Europe,Eastern Europe,Same Day,DEBIT
+Honduras,LATAM,Central America,First Class,DEBIT
+Colombia,LATAM,South America,First Class,DEBIT
+Perú,LATAM,South America,First Class,DEBIT
+Nicaragua,LATAM,Central America,First Class,DEBIT
+Suecia,Europe,Northern Europe,First Class,DEBIT
+Austria,Europe,Western Europe,First Class,DEBIT
+Bélgica,Europe,Western Europe,First Class,DEBIT
+Suiza,Europe,Western Europe,First Class,DEBIT
+Malasia,Pacific Asia,Southeast Asia,First Class,DEBIT
+Filipinas,Pacific Asia,Southeast Asia,First Class,DEBIT
+China,Pacific Asia,Eastern Asia,First Class,DEBIT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,First Class,DEBIT
+Vietnam,Pacific Asia,Southeast Asia,First Class,DEBIT
+Japón,Pacific Asia,Eastern Asia,First Class,DEBIT
+Nueva Zelanda,Pacific Asia,Oceania,First Class,DEBIT
+Canada,USCA,Canada,First Class,DEBIT
+Turquía,Pacific Asia,West Asia,First Class,DEBIT
+Bosnia y Herzegovina,Europe,Southern Europe,First Class,DEBIT
+Irak,Pacific Asia,West Asia,First Class,DEBIT
+Irán,Pacific Asia,South Asia,First Class,DEBIT
+Arabia Saudí,Pacific Asia,West Asia,First Class,DEBIT
+Nigeria,Africa,West Africa,First Class,DEBIT
+Egipto,Africa,North Africa,First Class,DEBIT
+Mozambique,Africa,East Africa,First Class,DEBIT
+SudAfrica,Africa,Southern Africa,First Class,DEBIT
+Argentina,LATAM,South America,First Class,DEBIT
+Irlanda,Europe,Northern Europe,First Class,DEBIT
+Marruecos,Africa,North Africa,Standard Class,DEBIT
+Níger,Africa,West Africa,Standard Class,DEBIT
+Zambia,Africa,East Africa,Standard Class,DEBIT
+Camerún,Africa,Central Africa,Standard Class,DEBIT
+Sudán,Africa,North Africa,Standard Class,DEBIT
+Zimbabue,Africa,East Africa,Standard Class,DEBIT
+Togo,Africa,West Africa,Standard Class,DEBIT
+Mozambique,Africa,East Africa,Standard Class,DEBIT
+Uganda,Africa,East Africa,Standard Class,DEBIT
+Kenia,Africa,East Africa,Standard Class,DEBIT
+Bangladés,Pacific Asia,South Asia,Standard Class,DEBIT
+Irak,Pacific Asia,West Asia,Standard Class,DEBIT
+Uzbekistán,Pacific Asia,Central Asia,Standard Class,DEBIT
+Israel,Pacific Asia,West Asia,Standard Class,DEBIT
+Azerbaiyán,Pacific Asia,West Asia,Standard Class,DEBIT
+Chile,LATAM,South America,Standard Class,DEBIT
+Guadalupe,LATAM,Caribbean,Standard Class,DEBIT
+Bolivia,LATAM,South America,Standard Class,DEBIT
+Perú,LATAM,South America,Standard Class,DEBIT
+Portugal,Europe,Southern Europe,Standard Class,DEBIT
+Polonia,Europe,Eastern Europe,Standard Class,DEBIT
+Rumania,Europe,Eastern Europe,Standard Class,DEBIT
+Bulgaria,Europe,Eastern Europe,Standard Class,DEBIT
+Bosnia y Herzegovina,Europe,Southern Europe,Standard Class,DEBIT
+Bielorrusia,Europe,Eastern Europe,Standard Class,DEBIT
+Lituania,Europe,Northern Europe,Standard Class,DEBIT
+Grecia,Europe,Southern Europe,Standard Class,DEBIT
+Estados Unidos,USCA,East of USA,First Class,DEBIT
+Estados Unidos,USCA,US Center,Same Day,DEBIT
+Cuba,LATAM,Caribbean,Same Day,CASH
+Argentina,LATAM,South America,Same Day,CASH
+Nicaragua,LATAM,Central America,Same Day,CASH
+El Salvador,LATAM,Central America,Same Day,CASH
+Colombia,LATAM,South America,Same Day,CASH
+Alemania,Europe,Western Europe,Same Day,CASH
+Austria,Europe,Western Europe,Same Day,CASH
+Indonesia,Pacific Asia,Southeast Asia,Same Day,CASH
+India,Pacific Asia,South Asia,Same Day,CASH
+Malasia,Pacific Asia,Southeast Asia,Same Day,CASH
+Filipinas,Pacific Asia,Southeast Asia,Same Day,CASH
+Estados Unidos,USCA,US Center,Same Day,CASH
+Estados Unidos,USCA,West of USA,Same Day,CASH
+Ucrania,Europe,Eastern Europe,Same Day,CASH
+Nigeria,Africa,West Africa,Same Day,CASH
+Bulgaria,Europe,Eastern Europe,Same Day,CASH
+Zimbabue,Africa,East Africa,Same Day,CASH
+Turquía,Pacific Asia,West Asia,Same Day,CASH
+Angola,Africa,Central Africa,Same Day,CASH
+Egipto,Africa,North Africa,Same Day,CASH
+Uzbekistán,Pacific Asia,Central Asia,Same Day,CASH
+Kirguistán,Pacific Asia,Central Asia,Same Day,CASH
+Venezuela,LATAM,South America,Same Day,CASH
+Bolivia,LATAM,South America,Same Day,CASH
+República Dominicana,LATAM,Caribbean,Same Day,CASH
+Brasil,LATAM,South America,Same Day,CASH
+España,Europe,Southern Europe,Same Day,CASH
+Argentina,LATAM,South America,Second Class,CASH
+Nicaragua,LATAM,Central America,Second Class,CASH
+Panamá,LATAM,Central America,Second Class,CASH
+Perú,LATAM,South America,Second Class,CASH
+El Salvador,LATAM,Central America,Second Class,CASH
+Alemania,Europe,Western Europe,Second Class,CASH
+Suiza,Europe,Western Europe,Second Class,CASH
+Japón,Pacific Asia,Eastern Asia,Second Class,CASH
+China,Pacific Asia,Eastern Asia,Second Class,CASH
+Bangladés,Pacific Asia,South Asia,Second Class,CASH
+India,Pacific Asia,South Asia,Second Class,CASH
+Indonesia,Pacific Asia,Southeast Asia,Second Class,CASH
+Filipinas,Pacific Asia,Southeast Asia,Second Class,CASH
+Estados Unidos,USCA,West of USA,Second Class,CASH
+Estados Unidos,USCA,US Center,Second Class,CASH
+Canada,USCA,Canada,Second Class,CASH
+Nigeria,Africa,West Africa,Second Class,CASH
+Egipto,Africa,North Africa,Second Class,CASH
+Ucrania,Europe,Eastern Europe,Second Class,CASH
+República Dominicana,LATAM,Caribbean,Second Class,CASH
+Venezuela,LATAM,South America,Second Class,CASH
+Bélgica,Europe,Western Europe,Second Class,CASH
+Honduras,LATAM,Central America,Second Class,CASH
+Guatemala,LATAM,Central America,Second Class,CASH
+Países Bajos,Europe,Western Europe,Second Class,CASH
+Irlanda,Europe,Northern Europe,Second Class,CASH
+Irán,Pacific Asia,South Asia,Second Class,CASH
+Zimbabue,Africa,East Africa,Second Class,CASH
+Rumania,Europe,Eastern Europe,Second Class,CASH
+Polonia,Europe,Eastern Europe,Second Class,CASH
+Zambia,Africa,East Africa,Second Class,CASH
+Afganistán,Pacific Asia,South Asia,Second Class,CASH
+Tailandia,Pacific Asia,Southeast Asia,Second Class,CASH
+Ghana,Africa,West Africa,Second Class,CASH
+Marruecos,Africa,North Africa,Second Class,CASH
+Costa de Marfil,Africa,West Africa,Second Class,CASH
+Uzbekistán,Pacific Asia,Central Asia,Second Class,CASH
+Arabia Saudí,Pacific Asia,West Asia,Second Class,CASH
+Uganda,Africa,East Africa,Second Class,CASH
+República Democrática del Congo,Africa,Central Africa,Second Class,CASH
+Madagascar,Africa,East Africa,Second Class,CASH
+Sudán,Africa,North Africa,Second Class,CASH
+Bielorrusia,Europe,Eastern Europe,Second Class,CASH
+Siria,Pacific Asia,West Asia,Second Class,CASH
+Bolivia,LATAM,South America,Second Class,CASH
+Colombia,LATAM,South America,Second Class,CASH
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Second Class,CASH
+Argelia,Africa,North Africa,Second Class,CASH
+Kazajistán,Pacific Asia,Central Asia,Second Class,CASH
+Irak,Pacific Asia,West Asia,Second Class,CASH
+Togo,Africa,West Africa,Second Class,CASH
+Tanzania,Africa,East Africa,Second Class,CASH
+Haití,LATAM,Caribbean,Same Day,CASH
+Suecia,Europe,Northern Europe,Same Day,CASH
+Italia,Europe,Southern Europe,Same Day,CASH
+Japón,Pacific Asia,Eastern Asia,Same Day,CASH
+Afganistán,Pacific Asia,South Asia,Same Day,CASH
+Estados Unidos,USCA,South of  USA,Same Day,CASH
+Bielorrusia,Europe,Eastern Europe,Same Day,CASH
+Marruecos,Africa,North Africa,Same Day,CASH
+Kazajistán,Pacific Asia,Central Asia,Same Day,CASH
+Uruguay,LATAM,South America,Same Day,CASH
+Chile,LATAM,South America,Same Day,CASH
+Países Bajos,Europe,Western Europe,Same Day,CASH
+Estados Unidos,USCA,West of USA,First Class,CASH
+Estados Unidos,USCA,South of  USA,First Class,CASH
+Níger,Africa,West Africa,First Class,CASH
+Canada,USCA,Canada,First Class,CASH
+Costa de Marfil,Africa,West Africa,First Class,CASH
+Zimbabue,Africa,East Africa,First Class,CASH
+SudAfrica,Africa,Southern Africa,First Class,CASH
+Argelia,Africa,North Africa,First Class,CASH
+Nigeria,Africa,West Africa,First Class,CASH
+Camerún,Africa,Central Africa,First Class,CASH
+Kenia,Africa,East Africa,First Class,CASH
+Egipto,Africa,North Africa,First Class,CASH
+República Democrática del Congo,Africa,Central Africa,First Class,CASH
+Australia,Pacific Asia,Oceania,First Class,CASH
+India,Pacific Asia,South Asia,First Class,CASH
+Indonesia,Pacific Asia,Southeast Asia,First Class,CASH
+Pakistán,Pacific Asia,South Asia,First Class,CASH
+Filipinas,Pacific Asia,Southeast Asia,First Class,CASH
+Corea del Sur,Pacific Asia,Eastern Asia,First Class,CASH
+Vietnam,Pacific Asia,Southeast Asia,First Class,CASH
+Papúa Nueva Guinea,Pacific Asia,Oceania,First Class,CASH
+Japón,Pacific Asia,Eastern Asia,First Class,CASH
+Bangladés,Pacific Asia,South Asia,First Class,CASH
+Tailandia,Pacific Asia,Southeast Asia,First Class,CASH
+Nueva Zelanda,Pacific Asia,Oceania,First Class,CASH
+Georgia,Pacific Asia,West Asia,First Class,CASH
+Israel,Pacific Asia,West Asia,First Class,CASH
+Arabia Saudí,Pacific Asia,West Asia,First Class,CASH
+Irak,Pacific Asia,West Asia,First Class,CASH
+República Dominicana,LATAM,Caribbean,First Class,CASH
+Guatemala,LATAM,Central America,First Class,CASH
+Argentina,LATAM,South America,First Class,CASH
+Honduras,LATAM,Central America,First Class,CASH
+Venezuela,LATAM,South America,First Class,CASH
+Colombia,LATAM,South America,First Class,CASH
+Nicaragua,LATAM,Central America,First Class,CASH
+Panamá,LATAM,Central America,First Class,CASH
+El Salvador,LATAM,Central America,First Class,CASH
+Cuba,LATAM,Caribbean,First Class,CASH
+Perú,LATAM,South America,First Class,CASH
+Jamaica,LATAM,Caribbean,First Class,CASH
+Chile,LATAM,South America,First Class,CASH
+Martinica,LATAM,Caribbean,First Class,CASH
+Francia,Europe,Western Europe,First Class,CASH
+Alemania,Europe,Western Europe,First Class,CASH
+Austria,Europe,Western Europe,First Class,CASH
+Italia,Europe,Southern Europe,First Class,CASH
+Noruega,Europe,Northern Europe,First Class,CASH
+España,Europe,Southern Europe,First Class,CASH
+Suecia,Europe,Northern Europe,First Class,CASH
+Países Bajos,Europe,Western Europe,First Class,CASH
+Irlanda,Europe,Northern Europe,First Class,CASH
+Polonia,Europe,Eastern Europe,First Class,CASH
+Ucrania,Europe,Eastern Europe,First Class,CASH
+Nigeria,Africa,West Africa,Standard Class,CASH
+Sudán,Africa,North Africa,Standard Class,CASH
+Zambia,Africa,East Africa,Standard Class,CASH
+SudAfrica,Africa,Southern Africa,Standard Class,CASH
+Camerún,Africa,Central Africa,Standard Class,CASH
+Angola,Africa,Central Africa,Standard Class,CASH
+República Democrática del Congo,Africa,Central Africa,Standard Class,CASH
+Benín,Africa,West Africa,Standard Class,CASH
+Marruecos,Africa,North Africa,Standard Class,CASH
+Togo,Africa,West Africa,Standard Class,CASH
+Kenia,Africa,East Africa,Standard Class,CASH
+Senegal,Africa,West Africa,Standard Class,CASH
+Libia,Africa,North Africa,Standard Class,CASH
+Uganda,Africa,East Africa,Standard Class,CASH
+Zimbabue,Africa,East Africa,Standard Class,CASH
+Costa de Marfil,Africa,West Africa,Standard Class,CASH
+Guinea,Africa,West Africa,Standard Class,CASH
+Mauritania,Africa,West Africa,Standard Class,CASH
+Sierra Leona,Africa,West Africa,Standard Class,CASH
+Mali,Africa,West Africa,Standard Class,CASH
+Madagascar,Africa,East Africa,Standard Class,CASH
+Indonesia,Pacific Asia,Southeast Asia,Standard Class,CASH
+Pakistán,Pacific Asia,South Asia,Standard Class,CASH
+Tailandia,Pacific Asia,Southeast Asia,Standard Class,CASH
+Bangladés,Pacific Asia,South Asia,Standard Class,CASH
+Singapur,Pacific Asia,Southeast Asia,Standard Class,CASH
+Vietnam,Pacific Asia,Southeast Asia,Standard Class,CASH
+Japón,Pacific Asia,Eastern Asia,Standard Class,CASH
+Corea del Sur,Pacific Asia,Eastern Asia,Standard Class,CASH
+Papúa Nueva Guinea,Pacific Asia,Oceania,Standard Class,CASH
+Nepal,Pacific Asia,South Asia,Standard Class,CASH
+Azerbaiyán,Pacific Asia,West Asia,Standard Class,CASH
+Kazajistán,Pacific Asia,Central Asia,Standard Class,CASH
+Irán,Pacific Asia,South Asia,Standard Class,CASH
+Georgia,Pacific Asia,West Asia,Standard Class,CASH
+Israel,Pacific Asia,West Asia,Standard Class,CASH
+Arabia Saudí,Pacific Asia,West Asia,Standard Class,CASH
+Jordania,Pacific Asia,West Asia,Standard Class,CASH
+España,Europe,Southern Europe,Standard Class,CASH
+Dinamarca,Europe,Northern Europe,Standard Class,CASH
+Finlandia,Europe,Northern Europe,Standard Class,CASH
+Irlanda,Europe,Northern Europe,Standard Class,CASH
+Polonia,Europe,Eastern Europe,Standard Class,CASH
+Rusia,Europe,Eastern Europe,Standard Class,CASH
+Rumania,Europe,Eastern Europe,Standard Class,CASH
+Bielorrusia,Europe,Eastern Europe,Standard Class,CASH
+Hungría,Europe,Eastern Europe,Standard Class,CASH
+Bulgaria,Europe,Eastern Europe,Standard Class,CASH
+República Checa,Europe,Eastern Europe,Standard Class,CASH
+Eslovaquia,Europe,Eastern Europe,Standard Class,CASH
+Noruega,Europe,Northern Europe,Standard Class,CASH
+Países Bajos,Europe,Western Europe,Standard Class,CASH
+Suiza,Europe,Western Europe,Standard Class,CASH
+Austria,Europe,Western Europe,Standard Class,CASH
+Chile,LATAM,South America,Standard Class,CASH
+Perú,LATAM,South America,Standard Class,CASH
+Colombia,LATAM,South America,Standard Class,CASH
+Bolivia,LATAM,South America,Standard Class,CASH
+Ecuador,LATAM,South America,Standard Class,CASH
+Venezuela,LATAM,South America,Standard Class,CASH
+Jamaica,LATAM,Caribbean,Standard Class,CASH
+Trinidad y Tobago,LATAM,Caribbean,Standard Class,CASH
+Guadalupe,LATAM,Caribbean,Standard Class,CASH
+El Salvador,LATAM,Central America,Standard Class,CASH
+Guatemala,LATAM,Central America,Same Day,TRANSFER
+El Salvador,LATAM,Central America,Same Day,TRANSFER
+Barbados,LATAM,Caribbean,Same Day,TRANSFER
+Argentina,LATAM,South America,Same Day,TRANSFER
+Países Bajos,Europe,Western Europe,Same Day,TRANSFER
+Portugal,Europe,Southern Europe,Same Day,TRANSFER
+España,Europe,Southern Europe,Same Day,TRANSFER
+China,Pacific Asia,Eastern Asia,Same Day,TRANSFER
+Vietnam,Pacific Asia,Southeast Asia,Same Day,TRANSFER
+Japón,Pacific Asia,Eastern Asia,Same Day,TRANSFER
+Nueva Zelanda,Pacific Asia,Oceania,Same Day,TRANSFER
+Estados Unidos,USCA,US Center,Same Day,TRANSFER
+SudAfrica,Africa,Southern Africa,Same Day,TRANSFER
+Arabia Saudí,Pacific Asia,West Asia,Same Day,TRANSFER
+Egipto,Africa,North Africa,Same Day,TRANSFER
+Senegal,Africa,West Africa,Same Day,TRANSFER
+Angola,Africa,Central Africa,Same Day,TRANSFER
+Kazajistán,Pacific Asia,Central Asia,Same Day,TRANSFER
+Siria,Pacific Asia,West Asia,Same Day,TRANSFER
+Mongolia,Pacific Asia,Eastern Asia,Same Day,TRANSFER
+Haití,LATAM,Caribbean,Same Day,TRANSFER
+Brasil,LATAM,South America,Same Day,TRANSFER
+República Dominicana,LATAM,Caribbean,Same Day,TRANSFER
+Honduras,LATAM,Central America,Same Day,TRANSFER
+España,Europe,Southern Europe,Second Class,TRANSFER
+Italia,Europe,Southern Europe,Second Class,TRANSFER
+Malasia,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Rusia,Europe,Eastern Europe,Second Class,TRANSFER
+Argelia,Africa,North Africa,Second Class,TRANSFER
+Marruecos,Africa,North Africa,Second Class,TRANSFER
+Bulgaria,Europe,Eastern Europe,Second Class,TRANSFER
+República Democrática del Congo,Africa,Central Africa,Second Class,TRANSFER
+Panamá,LATAM,Central America,Second Class,TRANSFER
+Colombia,LATAM,South America,Second Class,TRANSFER
+Chile,LATAM,South America,Second Class,TRANSFER
+Venezuela,LATAM,South America,Second Class,TRANSFER
+Austria,Europe,Western Europe,Second Class,TRANSFER
+Corea del Sur,Pacific Asia,Eastern Asia,Second Class,TRANSFER
+Filipinas,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Taiwán,Pacific Asia,Eastern Asia,Second Class,TRANSFER
+Bangladés,Pacific Asia,South Asia,Second Class,TRANSFER
+Senegal,Africa,West Africa,Second Class,TRANSFER
+Ghana,Africa,West Africa,Second Class,TRANSFER
+Madagascar,Africa,East Africa,Second Class,TRANSFER
+Polonia,Europe,Eastern Europe,Second Class,TRANSFER
+Arabia Saudí,Pacific Asia,West Asia,Second Class,TRANSFER
+Argentina,LATAM,South America,Second Class,TRANSFER
+Costa Rica,LATAM,Central America,Second Class,TRANSFER
+Vietnam,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Tailandia,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Nueva Zelanda,Pacific Asia,Oceania,Second Class,TRANSFER
+Angola,Africa,Central Africa,Second Class,TRANSFER
+Somalia,Africa,East Africa,Second Class,TRANSFER
+Mozambique,Africa,East Africa,Second Class,TRANSFER
+Siria,Pacific Asia,West Asia,Second Class,TRANSFER
+Kenia,Africa,East Africa,Second Class,TRANSFER
+Guyana,LATAM,South America,Second Class,TRANSFER
+Suiza,Europe,Western Europe,Second Class,TRANSFER
+Suecia,Europe,Northern Europe,Second Class,TRANSFER
+Bélgica,Europe,Western Europe,Second Class,TRANSFER
+Pakistán,Pacific Asia,South Asia,Second Class,TRANSFER
+Mali,Africa,West Africa,Second Class,TRANSFER
+Mauritania,Africa,West Africa,Second Class,TRANSFER
+Zambia,Africa,East Africa,Second Class,TRANSFER
+Canada,USCA,Canada,Second Class,TRANSFER
+Japón,Pacific Asia,Eastern Asia,Second Class,TRANSFER
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Túnez,Africa,North Africa,Second Class,TRANSFER
+SudAfrica,Africa,Southern Africa,Second Class,TRANSFER
+Venezuela,LATAM,South America,Same Day,TRANSFER
+Chile,LATAM,South America,Same Day,TRANSFER
+Italia,Europe,Southern Europe,Same Day,TRANSFER
+Austria,Europe,Western Europe,Same Day,TRANSFER
+India,Pacific Asia,South Asia,Same Day,TRANSFER
+Nepal,Pacific Asia,South Asia,Same Day,TRANSFER
+Afganistán,Pacific Asia,South Asia,Same Day,TRANSFER
+Irán,Pacific Asia,South Asia,Same Day,TRANSFER
+Nigeria,Africa,West Africa,Same Day,TRANSFER
+Polonia,Europe,Eastern Europe,Same Day,TRANSFER
+Irak,Pacific Asia,West Asia,Same Day,TRANSFER
+Suiza,Europe,Western Europe,First Class,TRANSFER
+Finlandia,Europe,Northern Europe,First Class,TRANSFER
+Bélgica,Europe,Western Europe,First Class,TRANSFER
+Países Bajos,Europe,Western Europe,First Class,TRANSFER
+Suecia,Europe,Northern Europe,First Class,TRANSFER
+Portugal,Europe,Southern Europe,First Class,TRANSFER
+Irlanda,Europe,Northern Europe,First Class,TRANSFER
+Indonesia,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Vietnam,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Pakistán,Pacific Asia,South Asia,First Class,TRANSFER
+Tailandia,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Filipinas,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Japón,Pacific Asia,Eastern Asia,First Class,TRANSFER
+Corea del Sur,Pacific Asia,Eastern Asia,First Class,TRANSFER
+Nueva Zelanda,Pacific Asia,Oceania,First Class,TRANSFER
+Estados Unidos,USCA,South of  USA,First Class,TRANSFER
+Kazajistán,Pacific Asia,Central Asia,First Class,TRANSFER
+Marruecos,Africa,North Africa,First Class,TRANSFER
+Moldavia,Europe,Eastern Europe,First Class,TRANSFER
+Turquía,Pacific Asia,West Asia,First Class,TRANSFER
+Mali,Africa,West Africa,First Class,TRANSFER
+Rusia,Europe,Eastern Europe,First Class,TRANSFER
+República Democrática del Congo,Africa,Central Africa,First Class,TRANSFER
+Egipto,Africa,North Africa,First Class,TRANSFER
+Irán,Pacific Asia,South Asia,First Class,TRANSFER
+Rumania,Europe,Eastern Europe,First Class,TRANSFER
+Arabia Saudí,Pacific Asia,West Asia,First Class,TRANSFER
+Kenia,Africa,East Africa,First Class,TRANSFER
+Senegal,Africa,West Africa,First Class,TRANSFER
+Bielorrusia,Europe,Eastern Europe,First Class,TRANSFER
+Tanzania,Africa,East Africa,First Class,TRANSFER
+Nigeria,Africa,West Africa,First Class,TRANSFER
+Uganda,Africa,East Africa,First Class,TRANSFER
+Mozambique,Africa,East Africa,First Class,TRANSFER
+Canada,USCA,Canada,First Class,TRANSFER
+Polonia,Europe,Eastern Europe,First Class,TRANSFER
+Georgia,Pacific Asia,West Asia,First Class,TRANSFER
+Benín,Africa,West Africa,First Class,TRANSFER
+Colombia,LATAM,South America,First Class,TRANSFER
+Haití,LATAM,Caribbean,First Class,TRANSFER
+República Dominicana,LATAM,Caribbean,First Class,TRANSFER
+Chile,LATAM,South America,First Class,TRANSFER
+Trinidad y Tobago,LATAM,Caribbean,First Class,TRANSFER
+Venezuela,LATAM,South America,First Class,TRANSFER
+Perú,LATAM,South America,First Class,TRANSFER
+Guatemala,LATAM,Central America,First Class,TRANSFER
+Martinica,LATAM,Caribbean,First Class,TRANSFER
+Uruguay,LATAM,South America,First Class,TRANSFER
+Kenia,Africa,East Africa,Standard Class,TRANSFER
+Níger,Africa,West Africa,Standard Class,TRANSFER
+Zambia,Africa,East Africa,Standard Class,TRANSFER
+Uganda,Africa,East Africa,Standard Class,TRANSFER
+Sudán,Africa,North Africa,Standard Class,TRANSFER
+Guinea-Bissau,Africa,West Africa,Standard Class,TRANSFER
+Senegal,Africa,West Africa,Standard Class,TRANSFER
+SudAfrica,Africa,Southern Africa,Standard Class,TRANSFER
+Zimbabue,Africa,East Africa,Standard Class,TRANSFER
+Argelia,Africa,North Africa,Standard Class,TRANSFER
+Camerún,Africa,Central Africa,Standard Class,TRANSFER
+Yibuti,Africa,East Africa,Standard Class,TRANSFER
+Etiopía,Africa,East Africa,Standard Class,TRANSFER
+Guinea,Africa,West Africa,Standard Class,TRANSFER
+Ruanda,Africa,East Africa,Standard Class,TRANSFER
+Costa de Marfil,Africa,West Africa,Standard Class,TRANSFER
+Mozambique,Africa,East Africa,Standard Class,TRANSFER
+Tailandia,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Corea del Sur,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Bangladés,Pacific Asia,South Asia,Standard Class,TRANSFER
+Pakistán,Pacific Asia,South Asia,Standard Class,TRANSFER
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Vietnam,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Singapur,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Hong Kong,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Afganistán,Pacific Asia,South Asia,Standard Class,TRANSFER
+Nueva Zelanda,Pacific Asia,Oceania,Standard Class,TRANSFER
+Kazajistán,Pacific Asia,Central Asia,Standard Class,TRANSFER
+Qatar,Pacific Asia,West Asia,Standard Class,TRANSFER
+Arabia Saudí,Pacific Asia,West Asia,Standard Class,TRANSFER
+Kirguistán,Pacific Asia,Central Asia,Standard Class,TRANSFER
+Israel,Pacific Asia,West Asia,Standard Class,TRANSFER
+Uzbekistán,Pacific Asia,Central Asia,Standard Class,TRANSFER
+Suecia,Europe,Northern Europe,Standard Class,TRANSFER
+Grecia,Europe,Southern Europe,Standard Class,TRANSFER
+Irlanda,Europe,Northern Europe,Standard Class,TRANSFER
+Rumania,Europe,Eastern Europe,Standard Class,TRANSFER
+Polonia,Europe,Eastern Europe,Standard Class,TRANSFER
+Albania,Europe,Southern Europe,Standard Class,TRANSFER
+Hungría,Europe,Eastern Europe,Standard Class,TRANSFER
+Bulgaria,Europe,Eastern Europe,Standard Class,TRANSFER
+Estonia,Europe,Northern Europe,Standard Class,TRANSFER
+República Checa,Europe,Eastern Europe,Standard Class,TRANSFER
+Lituania,Europe,Northern Europe,Standard Class,TRANSFER
+Bielorrusia,Europe,Eastern Europe,Standard Class,TRANSFER
+Croacia,Europe,Southern Europe,Standard Class,TRANSFER
+Suiza,Europe,Western Europe,Standard Class,TRANSFER
+Países Bajos,Europe,Western Europe,Standard Class,TRANSFER
+Bélgica,Europe,Western Europe,Standard Class,TRANSFER
+Perú,LATAM,South America,Standard Class,TRANSFER
+Venezuela,LATAM,South America,Standard Class,TRANSFER
+Paraguay,LATAM,South America,Standard Class,TRANSFER
+Jamaica,LATAM,Caribbean,Standard Class,TRANSFER
+Guadalupe,LATAM,Caribbean,Standard Class,TRANSFER
+Belice,LATAM,Central America,Standard Class,TRANSFER
+Nicaragua,LATAM,Central America,Same Day,TRANSFER
+Indonesia,Pacific Asia,Southeast Asia,Same Day,TRANSFER
+Malasia,Pacific Asia,Southeast Asia,Same Day,TRANSFER
+República Checa,Europe,Eastern Europe,Same Day,TRANSFER
+Rusia,Europe,Eastern Europe,Same Day,TRANSFER
+Togo,Africa,West Africa,Same Day,TRANSFER
+Panamá,LATAM,Central America,Same Day,TRANSFER
+Bélgica,Europe,Western Europe,Same Day,TRANSFER
+Uruguay,LATAM,South America,Second Class,TRANSFER
+Ecuador,LATAM,South America,Second Class,TRANSFER
+Bielorrusia,Europe,Eastern Europe,Second Class,TRANSFER
+Uzbekistán,Pacific Asia,Central Asia,Second Class,TRANSFER
+Zimbabue,Africa,East Africa,Second Class,TRANSFER
+Bolivia,LATAM,South America,Second Class,TRANSFER
+Perú,LATAM,South America,Second Class,TRANSFER
+Kazajistán,Pacific Asia,Central Asia,Second Class,TRANSFER
+Mongolia,Pacific Asia,Eastern Asia,Second Class,TRANSFER
+Kirguistán,Pacific Asia,Central Asia,Second Class,TRANSFER
+Luxemburgo,Europe,Western Europe,Second Class,TRANSFER
+Moldavia,Europe,Eastern Europe,Second Class,TRANSFER
+Benín,Africa,West Africa,Second Class,TRANSFER
+Costa de Marfil,Africa,West Africa,Second Class,TRANSFER
+Noruega,Europe,Northern Europe,Second Class,TRANSFER
+Nepal,Pacific Asia,South Asia,Second Class,TRANSFER
+Sudán del Sur,Africa,East Africa,Second Class,TRANSFER
+República Checa,Europe,Eastern Europe,Second Class,TRANSFER
+Guadalupe,LATAM,Caribbean,Second Class,TRANSFER
+Paraguay,LATAM,South America,Second Class,TRANSFER
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Second Class,TRANSFER
+Níger,Africa,West Africa,Second Class,TRANSFER
+Corea del Sur,Pacific Asia,Eastern Asia,Same Day,TRANSFER
+Filipinas,Pacific Asia,Southeast Asia,Same Day,TRANSFER
+Uganda,Africa,East Africa,Same Day,TRANSFER
+Qatar,Pacific Asia,West Asia,Same Day,TRANSFER
+Ecuador,LATAM,South America,Same Day,TRANSFER
+Somalia,Africa,East Africa,First Class,TRANSFER
+Costa de Marfil,Africa,West Africa,First Class,TRANSFER
+Botsuana,Africa,Southern Africa,First Class,TRANSFER
+Togo,Africa,West Africa,First Class,TRANSFER
+Argelia,Africa,North Africa,First Class,TRANSFER
+Angola,Africa,Central Africa,First Class,TRANSFER
+Singapur,Pacific Asia,Southeast Asia,First Class,TRANSFER
+Mongolia,Pacific Asia,Eastern Asia,First Class,TRANSFER
+Turkmenistán,Pacific Asia,Central Asia,First Class,TRANSFER
+Noruega,Europe,Northern Europe,First Class,TRANSFER
+Hungría,Europe,Eastern Europe,First Class,TRANSFER
+Bulgaria,Europe,Eastern Europe,First Class,TRANSFER
+Ucrania,Europe,Eastern Europe,First Class,TRANSFER
+Albania,Europe,Southern Europe,First Class,TRANSFER
+Paraguay,LATAM,South America,First Class,TRANSFER
+Burkina Faso,Africa,West Africa,Standard Class,TRANSFER
+Túnez,Africa,North Africa,Standard Class,TRANSFER
+Angola,Africa,Central Africa,Standard Class,TRANSFER
+Botsuana,Africa,Southern Africa,Standard Class,TRANSFER
+Libia,Africa,North Africa,Standard Class,TRANSFER
+Madagascar,Africa,East Africa,Standard Class,TRANSFER
+Sierra Leona,Africa,West Africa,Standard Class,TRANSFER
+Togo,Africa,West Africa,Standard Class,TRANSFER
+Eritrea,Africa,East Africa,Standard Class,TRANSFER
+Nepal,Pacific Asia,South Asia,Standard Class,TRANSFER
+Bután,Pacific Asia,South Asia,Standard Class,TRANSFER
+Laos,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Camboya,Pacific Asia,Southeast Asia,Standard Class,TRANSFER
+Mongolia,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Georgia,Pacific Asia,West Asia,Standard Class,TRANSFER
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Standard Class,TRANSFER
+Siria,Pacific Asia,West Asia,Standard Class,TRANSFER
+Dinamarca,Europe,Northern Europe,Standard Class,TRANSFER
+Moldavia,Europe,Eastern Europe,Standard Class,TRANSFER
+Guayana Francesa,LATAM,South America,Standard Class,TRANSFER
+Trinidad y Tobago,LATAM,Caribbean,Standard Class,TRANSFER
+Martinica,LATAM,Caribbean,Standard Class,TRANSFER
+República Dominicana,LATAM,Caribbean,Same Day,PAYMENT
+México,LATAM,Central America,Same Day,PAYMENT
+Suecia,Europe,Northern Europe,Same Day,PAYMENT
+Reino Unido,Europe,Northern Europe,Same Day,PAYMENT
+Francia,Europe,Western Europe,Same Day,PAYMENT
+Alemania,Europe,Western Europe,Same Day,PAYMENT
+Irlanda,Europe,Northern Europe,Same Day,PAYMENT
+Austria,Europe,Western Europe,Same Day,PAYMENT
+Países Bajos,Europe,Western Europe,Same Day,PAYMENT
+Filipinas,Pacific Asia,Southeast Asia,Same Day,PAYMENT
+Indonesia,Pacific Asia,Southeast Asia,Same Day,PAYMENT
+Malasia,Pacific Asia,Southeast Asia,Same Day,PAYMENT
+SudAfrica,Africa,Southern Africa,Same Day,PAYMENT
+República Democrática del Congo,Africa,Central Africa,Same Day,PAYMENT
+Somalia,Africa,East Africa,Same Day,PAYMENT
+Kazajistán,Pacific Asia,Central Asia,Same Day,PAYMENT
+Egipto,Africa,North Africa,Same Day,PAYMENT
+Rusia,Europe,Eastern Europe,Same Day,PAYMENT
+Ghana,Africa,West Africa,Same Day,PAYMENT
+Angola,Africa,Central Africa,Same Day,PAYMENT
+Lituania,Europe,Northern Europe,Same Day,PAYMENT
+Nicaragua,LATAM,Central America,Same Day,PAYMENT
+Guatemala,LATAM,Central America,Same Day,PAYMENT
+Colombia,LATAM,South America,Same Day,PAYMENT
+Chile,LATAM,South America,Same Day,PAYMENT
+Portugal,Europe,Southern Europe,Same Day,PAYMENT
+Bélgica,Europe,Western Europe,Second Class,PAYMENT
+Singapur,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Tailandia,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Camboya,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+Rusia,Europe,Eastern Europe,Second Class,PAYMENT
+Nigeria,Africa,West Africa,Second Class,PAYMENT
+Lituania,Europe,Northern Europe,Second Class,PAYMENT
+Ghana,Africa,West Africa,Second Class,PAYMENT
+Irak,Pacific Asia,West Asia,Second Class,PAYMENT
+Zambia,Africa,East Africa,Second Class,PAYMENT
+Irlanda,Europe,Northern Europe,Second Class,PAYMENT
+Colombia,LATAM,South America,Second Class,PAYMENT
+Perú,LATAM,South America,Second Class,PAYMENT
+Venezuela,LATAM,South America,Second Class,PAYMENT
+Chile,LATAM,South America,Second Class,PAYMENT
+Suiza,Europe,Western Europe,Second Class,PAYMENT
+Bangladés,Pacific Asia,South Asia,Second Class,PAYMENT
+Afganistán,Pacific Asia,South Asia,Second Class,PAYMENT
+Marruecos,Africa,North Africa,Second Class,PAYMENT
+Georgia,Pacific Asia,West Asia,Second Class,PAYMENT
+Liberia,Africa,West Africa,Second Class,PAYMENT
+Rumania,Europe,Eastern Europe,Second Class,PAYMENT
+Argelia,Africa,North Africa,Second Class,PAYMENT
+Ucrania,Europe,Eastern Europe,Second Class,PAYMENT
+Tanzania,Africa,East Africa,Second Class,PAYMENT
+Guinea,Africa,West Africa,Second Class,PAYMENT
+Canada,USCA,Canada,Second Class,PAYMENT
+Angola,Africa,Central Africa,Second Class,PAYMENT
+Kazajistán,Pacific Asia,Central Asia,Second Class,PAYMENT
+Portugal,Europe,Southern Europe,Second Class,PAYMENT
+Ecuador,LATAM,South America,Second Class,PAYMENT
+Sudán,Africa,North Africa,Second Class,PAYMENT
+Senegal,Africa,West Africa,Second Class,PAYMENT
+Mongolia,Pacific Asia,Eastern Asia,Second Class,PAYMENT
+Noruega,Europe,Northern Europe,Second Class,PAYMENT
+Moldavia,Europe,Eastern Europe,Second Class,PAYMENT
+Somalia,Africa,East Africa,Second Class,PAYMENT
+Jordania,Pacific Asia,West Asia,Second Class,PAYMENT
+Gabón,Africa,Central Africa,Second Class,PAYMENT
+Madagascar,Africa,East Africa,Second Class,PAYMENT
+Kirguistán,Pacific Asia,Central Asia,Second Class,PAYMENT
+Dinamarca,Europe,Northern Europe,Second Class,PAYMENT
+Uruguay,LATAM,South America,Second Class,PAYMENT
+Haití,LATAM,Caribbean,Second Class,PAYMENT
+Bolivia,LATAM,South America,Second Class,PAYMENT
+Pakistán,Pacific Asia,South Asia,Second Class,PAYMENT
+Uzbekistán,Pacific Asia,Central Asia,Second Class,PAYMENT
+Hungría,Europe,Eastern Europe,Second Class,PAYMENT
+Azerbaiyán,Pacific Asia,West Asia,Second Class,PAYMENT
+Polonia,Europe,Eastern Europe,Second Class,PAYMENT
+Venezuela,LATAM,South America,Same Day,PAYMENT
+Bélgica,Europe,Western Europe,Same Day,PAYMENT
+Bangladés,Pacific Asia,South Asia,Same Day,PAYMENT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Same Day,PAYMENT
+India,Pacific Asia,South Asia,Same Day,PAYMENT
+Argelia,Africa,North Africa,Same Day,PAYMENT
+Irán,Pacific Asia,South Asia,Same Day,PAYMENT
+Tanzania,Africa,East Africa,Same Day,PAYMENT
+Marruecos,Africa,North Africa,Same Day,PAYMENT
+Mozambique,Africa,East Africa,Same Day,PAYMENT
+Rumania,Europe,Eastern Europe,Same Day,PAYMENT
+Mali,Africa,West Africa,First Class,PAYMENT
+Nigeria,Africa,West Africa,First Class,PAYMENT
+SudAfrica,Africa,Southern Africa,First Class,PAYMENT
+Marruecos,Africa,North Africa,First Class,PAYMENT
+Egipto,Africa,North Africa,First Class,PAYMENT
+Senegal,Africa,West Africa,First Class,PAYMENT
+Botsuana,Africa,Southern Africa,First Class,PAYMENT
+Níger,Africa,West Africa,First Class,PAYMENT
+Sudán,Africa,North Africa,First Class,PAYMENT
+Angola,Africa,Central Africa,First Class,PAYMENT
+Libia,Africa,North Africa,First Class,PAYMENT
+Mozambique,Africa,East Africa,First Class,PAYMENT
+Tanzania,Africa,East Africa,First Class,PAYMENT
+República del Congo,Africa,Central Africa,First Class,PAYMENT
+Túnez,Africa,North Africa,First Class,PAYMENT
+Filipinas,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Japón,Pacific Asia,Eastern Asia,First Class,PAYMENT
+Hong Kong,Pacific Asia,Eastern Asia,First Class,PAYMENT
+Pakistán,Pacific Asia,South Asia,First Class,PAYMENT
+Singapur,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Afganistán,Pacific Asia,South Asia,First Class,PAYMENT
+Tailandia,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Corea del Sur,Pacific Asia,Eastern Asia,First Class,PAYMENT
+Vietnam,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Bangladés,Pacific Asia,South Asia,First Class,PAYMENT
+Nepal,Pacific Asia,South Asia,First Class,PAYMENT
+Nueva Zelanda,Pacific Asia,Oceania,First Class,PAYMENT
+Irán,Pacific Asia,South Asia,First Class,PAYMENT
+Irak,Pacific Asia,West Asia,First Class,PAYMENT
+Arabia Saudí,Pacific Asia,West Asia,First Class,PAYMENT
+Emiratos Árabes Unidos,Pacific Asia,West Asia,First Class,PAYMENT
+Perú,LATAM,South America,First Class,PAYMENT
+Argentina,LATAM,South America,First Class,PAYMENT
+Brasil,LATAM,South America,First Class,PAYMENT
+Chile,LATAM,South America,First Class,PAYMENT
+Cuba,LATAM,Caribbean,First Class,PAYMENT
+Ecuador,LATAM,South America,First Class,PAYMENT
+Trinidad y Tobago,LATAM,Caribbean,First Class,PAYMENT
+Nicaragua,LATAM,Central America,First Class,PAYMENT
+Portugal,Europe,Southern Europe,First Class,PAYMENT
+Suecia,Europe,Northern Europe,First Class,PAYMENT
+Irlanda,Europe,Northern Europe,First Class,PAYMENT
+Finlandia,Europe,Northern Europe,First Class,PAYMENT
+Lituania,Europe,Northern Europe,First Class,PAYMENT
+Rumania,Europe,Eastern Europe,First Class,PAYMENT
+Hungría,Europe,Eastern Europe,First Class,PAYMENT
+Ucrania,Europe,Eastern Europe,First Class,PAYMENT
+Polonia,Europe,Eastern Europe,First Class,PAYMENT
+Países Bajos,Europe,Western Europe,First Class,PAYMENT
+Austria,Europe,Western Europe,First Class,PAYMENT
+Egipto,Africa,North Africa,Standard Class,PAYMENT
+Marruecos,Africa,North Africa,Standard Class,PAYMENT
+SudAfrica,Africa,Southern Africa,Standard Class,PAYMENT
+Níger,Africa,West Africa,Standard Class,PAYMENT
+Kenia,Africa,East Africa,Standard Class,PAYMENT
+República del Congo,Africa,Central Africa,Standard Class,PAYMENT
+Camerún,Africa,Central Africa,Standard Class,PAYMENT
+Mozambique,Africa,East Africa,Standard Class,PAYMENT
+Senegal,Africa,West Africa,Standard Class,PAYMENT
+Guinea-Bissau,Africa,West Africa,Standard Class,PAYMENT
+Sudán,Africa,North Africa,Standard Class,PAYMENT
+Ghana,Africa,West Africa,Standard Class,PAYMENT
+Túnez,Africa,North Africa,Standard Class,PAYMENT
+Sierra Leona,Africa,West Africa,Standard Class,PAYMENT
+Angola,Africa,Central Africa,Standard Class,PAYMENT
+Uganda,Africa,East Africa,Standard Class,PAYMENT
+Libia,Africa,North Africa,Standard Class,PAYMENT
+Madagascar,Africa,East Africa,Standard Class,PAYMENT
+Mali,Africa,West Africa,Standard Class,PAYMENT
+República Centroafricana,Africa,Central Africa,Standard Class,PAYMENT
+Yibuti,Africa,East Africa,Standard Class,PAYMENT
+Ruanda,Africa,East Africa,Standard Class,PAYMENT
+Guinea,Africa,West Africa,Standard Class,PAYMENT
+Namibia,Africa,Southern Africa,Standard Class,PAYMENT
+Costa de Marfil,Africa,West Africa,Standard Class,PAYMENT
+Hong Kong,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Corea del Sur,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Papúa Nueva Guinea,Pacific Asia,Oceania,Standard Class,PAYMENT
+Kazajistán,Pacific Asia,Central Asia,Standard Class,PAYMENT
+Kirguistán,Pacific Asia,Central Asia,Standard Class,PAYMENT
+Georgia,Pacific Asia,West Asia,Standard Class,PAYMENT
+Uzbekistán,Pacific Asia,Central Asia,Standard Class,PAYMENT
+Yemen,Pacific Asia,West Asia,Standard Class,PAYMENT
+Siria,Pacific Asia,West Asia,Standard Class,PAYMENT
+Jordania,Pacific Asia,West Asia,Standard Class,PAYMENT
+Qatar,Pacific Asia,West Asia,Standard Class,PAYMENT
+Malasia,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Camboya,Pacific Asia,Southeast Asia,Standard Class,PAYMENT
+Bangladés,Pacific Asia,South Asia,Standard Class,PAYMENT
+Afganistán,Pacific Asia,South Asia,Standard Class,PAYMENT
+Finlandia,Europe,Northern Europe,Standard Class,PAYMENT
+Polonia,Europe,Eastern Europe,Standard Class,PAYMENT
+República Checa,Europe,Eastern Europe,Standard Class,PAYMENT
+Bielorrusia,Europe,Eastern Europe,Standard Class,PAYMENT
+Lituania,Europe,Northern Europe,Standard Class,PAYMENT
+Grecia,Europe,Southern Europe,Standard Class,PAYMENT
+Croacia,Europe,Southern Europe,Standard Class,PAYMENT
+Portugal,Europe,Southern Europe,Standard Class,PAYMENT
+Chipre,Europe,Southern Europe,Standard Class,PAYMENT
+Bélgica,Europe,Western Europe,Standard Class,PAYMENT
+Colombia,LATAM,South America,Standard Class,PAYMENT
+Bolivia,LATAM,South America,Standard Class,PAYMENT
+Surinam,LATAM,South America,Standard Class,PAYMENT
+Ecuador,LATAM,South America,Standard Class,PAYMENT
+Chile,LATAM,South America,Standard Class,PAYMENT
+Guyana,LATAM,South America,Standard Class,PAYMENT
+Uruguay,LATAM,South America,Standard Class,PAYMENT
+Haití,LATAM,Caribbean,Standard Class,PAYMENT
+Guadalupe,LATAM,Caribbean,Standard Class,PAYMENT
+Jamaica,LATAM,Caribbean,Standard Class,PAYMENT
+República Dominicana,LATAM,Caribbean,Same Day,DEBIT
+Perú,LATAM,South America,Same Day,DEBIT
+Nicaragua,LATAM,Central America,Same Day,DEBIT
+Noruega,Europe,Northern Europe,Same Day,DEBIT
+Países Bajos,Europe,Western Europe,Same Day,DEBIT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Same Day,DEBIT
+Camboya,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Tailandia,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Pakistán,Pacific Asia,South Asia,Same Day,DEBIT
+Ucrania,Europe,Eastern Europe,Same Day,DEBIT
+Nigeria,Africa,West Africa,Same Day,DEBIT
+Costa de Marfil,Africa,West Africa,Same Day,DEBIT
+Irán,Pacific Asia,South Asia,Same Day,DEBIT
+Togo,Africa,West Africa,Same Day,DEBIT
+República Democrática del Congo,Africa,Central Africa,Same Day,DEBIT
+Tanzania,Africa,East Africa,Same Day,DEBIT
+Albania,Europe,Southern Europe,Same Day,DEBIT
+Lituania,Europe,Northern Europe,Same Day,DEBIT
+Líbano,Pacific Asia,West Asia,Same Day,DEBIT
+Marruecos,Africa,North Africa,Same Day,DEBIT
+Barbados,LATAM,Caribbean,Same Day,DEBIT
+Pakistán,Pacific Asia,South Asia,Second Class,DEBIT
+Tailandia,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Japón,Pacific Asia,Eastern Asia,Second Class,DEBIT
+Zimbabue,Africa,East Africa,Second Class,DEBIT
+Tanzania,Africa,East Africa,Second Class,DEBIT
+Camerún,Africa,Central Africa,Second Class,DEBIT
+República Democrática del Congo,Africa,Central Africa,Second Class,DEBIT
+Irlanda,Europe,Northern Europe,Second Class,DEBIT
+Hungría,Europe,Eastern Europe,Second Class,DEBIT
+Moldavia,Europe,Eastern Europe,Second Class,DEBIT
+Perú,LATAM,South America,Second Class,DEBIT
+Noruega,Europe,Northern Europe,Second Class,DEBIT
+Madagascar,Africa,East Africa,Second Class,DEBIT
+Uzbekistán,Pacific Asia,Central Asia,Second Class,DEBIT
+Argelia,Africa,North Africa,Second Class,DEBIT
+SudAfrica,Africa,Southern Africa,Second Class,DEBIT
+Kirguistán,Pacific Asia,Central Asia,Second Class,DEBIT
+Rumania,Europe,Eastern Europe,Second Class,DEBIT
+Azerbaiyán,Pacific Asia,West Asia,Second Class,DEBIT
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Second Class,DEBIT
+Benín,Africa,West Africa,Second Class,DEBIT
+Mozambique,Africa,East Africa,Second Class,DEBIT
+Senegal,Africa,West Africa,Second Class,DEBIT
+Uruguay,LATAM,South America,Second Class,DEBIT
+Paraguay,LATAM,South America,Second Class,DEBIT
+Barbados,LATAM,Caribbean,Second Class,DEBIT
+Hong Kong,Pacific Asia,Eastern Asia,Second Class,DEBIT
+Yemen,Pacific Asia,West Asia,Second Class,DEBIT
+Mali,Africa,West Africa,Second Class,DEBIT
+Togo,Africa,West Africa,Second Class,DEBIT
+Dinamarca,Europe,Northern Europe,Second Class,DEBIT
+Polonia,Europe,Eastern Europe,Second Class,DEBIT
+Eslovaquia,Europe,Eastern Europe,Second Class,DEBIT
+Lituania,Europe,Northern Europe,Second Class,DEBIT
+Bulgaria,Europe,Eastern Europe,Second Class,DEBIT
+Bielorrusia,Europe,Eastern Europe,Second Class,DEBIT
+Vietnam,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Camboya,Pacific Asia,Southeast Asia,Second Class,DEBIT
+Tayikistán,Pacific Asia,Central Asia,Second Class,DEBIT
+Chile,LATAM,South America,Same Day,DEBIT
+Corea del Sur,Pacific Asia,Eastern Asia,Same Day,DEBIT
+Filipinas,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Vietnam,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Israel,Pacific Asia,West Asia,Same Day,DEBIT
+Rumania,Europe,Eastern Europe,Same Day,DEBIT
+Egipto,Africa,North Africa,Same Day,DEBIT
+Azerbaiyán,Pacific Asia,West Asia,Same Day,DEBIT
+Bolivia,LATAM,South America,Same Day,DEBIT
+Martinica,LATAM,Caribbean,Same Day,DEBIT
+Irlanda,Europe,Northern Europe,Same Day,DEBIT
+Túnez,Africa,North Africa,First Class,DEBIT
+Ghana,Africa,West Africa,First Class,DEBIT
+Mali,Africa,West Africa,First Class,DEBIT
+República Democrática del Congo,Africa,Central Africa,First Class,DEBIT
+Argelia,Africa,North Africa,First Class,DEBIT
+Níger,Africa,West Africa,First Class,DEBIT
+Somalia,Africa,East Africa,First Class,DEBIT
+Guinea-Bissau,Africa,West Africa,First Class,DEBIT
+Sudán,Africa,North Africa,First Class,DEBIT
+Camerún,Africa,Central Africa,First Class,DEBIT
+Lesoto,Africa,Southern Africa,First Class,DEBIT
+Angola,Africa,Central Africa,First Class,DEBIT
+Uganda,Africa,East Africa,First Class,DEBIT
+Ruanda,Africa,East Africa,First Class,DEBIT
+Tanzania,Africa,East Africa,First Class,DEBIT
+Libia,Africa,North Africa,First Class,DEBIT
+Costa de Marfil,Africa,West Africa,First Class,DEBIT
+Camboya,Pacific Asia,Southeast Asia,First Class,DEBIT
+Bangladés,Pacific Asia,South Asia,First Class,DEBIT
+Corea del Sur,Pacific Asia,Eastern Asia,First Class,DEBIT
+Afganistán,Pacific Asia,South Asia,First Class,DEBIT
+Papúa Nueva Guinea,Pacific Asia,Oceania,First Class,DEBIT
+Yemen,Pacific Asia,West Asia,First Class,DEBIT
+Líbano,Pacific Asia,West Asia,First Class,DEBIT
+Georgia,Pacific Asia,West Asia,First Class,DEBIT
+Uzbekistán,Pacific Asia,Central Asia,First Class,DEBIT
+Jamaica,LATAM,Caribbean,First Class,DEBIT
+Haití,LATAM,Caribbean,First Class,DEBIT
+Barbados,LATAM,Caribbean,First Class,DEBIT
+Chile,LATAM,South America,First Class,DEBIT
+Venezuela,LATAM,South America,First Class,DEBIT
+Uruguay,LATAM,South America,First Class,DEBIT
+Paraguay,LATAM,South America,First Class,DEBIT
+Panamá,LATAM,Central America,First Class,DEBIT
+Dinamarca,Europe,Northern Europe,First Class,DEBIT
+Rusia,Europe,Eastern Europe,First Class,DEBIT
+Montenegro,Europe,Southern Europe,First Class,DEBIT
+Hungría,Europe,Eastern Europe,First Class,DEBIT
+Estonia,Europe,Northern Europe,First Class,DEBIT
+Bielorrusia,Europe,Eastern Europe,First Class,DEBIT
+Lituania,Europe,Northern Europe,First Class,DEBIT
+Bulgaria,Europe,Eastern Europe,First Class,DEBIT
+Finlandia,Europe,Northern Europe,First Class,DEBIT
+Argelia,Africa,North Africa,Standard Class,DEBIT
+Liberia,Africa,West Africa,Standard Class,DEBIT
+Guinea-Bissau,Africa,West Africa,Standard Class,DEBIT
+Sierra Leona,Africa,West Africa,Standard Class,DEBIT
+Mauritania,Africa,West Africa,Standard Class,DEBIT
+Mali,Africa,West Africa,Standard Class,DEBIT
+Benín,Africa,West Africa,Standard Class,DEBIT
+Namibia,Africa,Southern Africa,Standard Class,DEBIT
+Lesoto,Africa,Southern Africa,Standard Class,DEBIT
+Angola,Africa,Central Africa,Standard Class,DEBIT
+Madagascar,Africa,East Africa,Standard Class,DEBIT
+Yibuti,Africa,East Africa,Standard Class,DEBIT
+Ruanda,Africa,East Africa,Standard Class,DEBIT
+Papúa Nueva Guinea,Pacific Asia,Oceania,Standard Class,DEBIT
+Taiwán,Pacific Asia,Eastern Asia,Standard Class,DEBIT
+Kirguistán,Pacific Asia,Central Asia,Standard Class,DEBIT
+Jordania,Pacific Asia,West Asia,Standard Class,DEBIT
+Siria,Pacific Asia,West Asia,Standard Class,DEBIT
+Georgia,Pacific Asia,West Asia,Standard Class,DEBIT
+Líbano,Pacific Asia,West Asia,Standard Class,DEBIT
+Nepal,Pacific Asia,South Asia,Standard Class,DEBIT
+Camboya,Pacific Asia,Southeast Asia,Standard Class,DEBIT
+Moldavia,Europe,Eastern Europe,Standard Class,DEBIT
+Hungría,Europe,Eastern Europe,Standard Class,DEBIT
+Eslovaquia,Europe,Eastern Europe,Standard Class,DEBIT
+Finlandia,Europe,Northern Europe,Standard Class,DEBIT
+Croacia,Europe,Southern Europe,Standard Class,DEBIT
+Albania,Europe,Southern Europe,Standard Class,DEBIT
+Luxemburgo,Europe,Western Europe,Standard Class,DEBIT
+Ecuador,LATAM,South America,Standard Class,DEBIT
+Uruguay,LATAM,South America,Standard Class,DEBIT
+Paraguay,LATAM,South America,Standard Class,DEBIT
+Trinidad y Tobago,LATAM,Caribbean,Standard Class,DEBIT
+Jamaica,LATAM,Caribbean,Standard Class,DEBIT
+Martinica,LATAM,Caribbean,Standard Class,DEBIT
+Portugal,Europe,Southern Europe,Same Day,DEBIT
+Nepal,Pacific Asia,South Asia,Same Day,DEBIT
+Nueva Zelanda,Pacific Asia,Oceania,Same Day,DEBIT
+Libia,Africa,North Africa,Same Day,DEBIT
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Same Day,DEBIT
+Gabón,Africa,Central Africa,Same Day,DEBIT
+Chad,Africa,Central Africa,Same Day,DEBIT
+Suiza,Europe,Western Europe,Same Day,DEBIT
+Martinica,LATAM,Caribbean,Second Class,DEBIT
+Portugal,Europe,Southern Europe,Second Class,DEBIT
+Guadalupe,LATAM,Caribbean,Second Class,DEBIT
+República de Gambia,Africa,West Africa,Second Class,DEBIT
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Second Class,DEBIT
+Angola,Africa,Central Africa,Same Day,DEBIT
+Ecuador,LATAM,South America,Same Day,DEBIT
+Gabón,Africa,Central Africa,Second Class,DEBIT
+Trinidad y Tobago,LATAM,Caribbean,Second Class,DEBIT
+Zambia,Africa,East Africa,First Class,DEBIT
+Kenia,Africa,East Africa,First Class,DEBIT
+Jordania,Pacific Asia,West Asia,First Class,DEBIT
+Mongolia,Pacific Asia,Eastern Asia,First Class,DEBIT
+Bolivia,LATAM,South America,First Class,DEBIT
+Guyana,LATAM,South America,First Class,DEBIT
+Albania,Europe,Southern Europe,First Class,DEBIT
+República Checa,Europe,Eastern Europe,First Class,DEBIT
+República Centroafricana,Africa,Central Africa,Standard Class,DEBIT
+Etiopía,Africa,East Africa,Standard Class,DEBIT
+Guinea,Africa,West Africa,Standard Class,DEBIT
+Macedonia,Europe,Southern Europe,Standard Class,DEBIT
+Montenegro,Europe,Southern Europe,Standard Class,DEBIT
+Surinam,LATAM,South America,Standard Class,DEBIT
+Benín,Africa,West Africa,Standard Class,PAYMENT
+Turkmenistán,Pacific Asia,Central Asia,Standard Class,PAYMENT
+Azerbaiyán,Pacific Asia,West Asia,Standard Class,PAYMENT
+Bulgaria,Europe,Eastern Europe,Standard Class,PAYMENT
+Estonia,Europe,Northern Europe,Standard Class,PAYMENT
+Eslovaquia,Europe,Eastern Europe,Standard Class,PAYMENT
+Bosnia y Herzegovina,Europe,Southern Europe,Standard Class,PAYMENT
+Martinica,LATAM,Caribbean,Standard Class,PAYMENT
+Jamaica,LATAM,Caribbean,Same Day,PAYMENT
+Singapur,Pacific Asia,Southeast Asia,Same Day,PAYMENT
+Costa de Marfil,Africa,West Africa,Same Day,PAYMENT
+Canada,USCA,Canada,Same Day,PAYMENT
+Kenia,Africa,East Africa,Same Day,PAYMENT
+Perú,LATAM,South America,Same Day,PAYMENT
+Japón,Pacific Asia,Eastern Asia,Second Class,PAYMENT
+Trinidad y Tobago,LATAM,Caribbean,Second Class,PAYMENT
+Nepal,Pacific Asia,South Asia,Second Class,PAYMENT
+República Checa,Europe,Eastern Europe,Second Class,PAYMENT
+Yibuti,Africa,East Africa,Second Class,PAYMENT
+Kenia,Africa,East Africa,Second Class,PAYMENT
+Martinica,LATAM,Caribbean,Second Class,PAYMENT
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Second Class,PAYMENT
+Noruega,Europe,Northern Europe,Same Day,PAYMENT
+Corea del Sur,Pacific Asia,Eastern Asia,Same Day,PAYMENT
+Vietnam,Pacific Asia,Southeast Asia,Same Day,PAYMENT
+Nueva Zelanda,Pacific Asia,Oceania,Same Day,PAYMENT
+Mali,Africa,West Africa,Same Day,PAYMENT
+Gabón,Africa,Central Africa,First Class,PAYMENT
+Argelia,Africa,North Africa,First Class,PAYMENT
+Camboya,Pacific Asia,Southeast Asia,First Class,PAYMENT
+Jordania,Pacific Asia,West Asia,First Class,PAYMENT
+Guayana Francesa,LATAM,South America,First Class,PAYMENT
+Haití,LATAM,Caribbean,First Class,PAYMENT
+Estonia,Europe,Northern Europe,First Class,PAYMENT
+Suiza,Europe,Western Europe,First Class,PAYMENT
+Bélgica,Europe,Western Europe,First Class,PAYMENT
+Nepal,Pacific Asia,South Asia,First Class,CASH
+Bulgaria,Europe,Eastern Europe,First Class,CASH
+Kazajistán,Pacific Asia,Central Asia,First Class,CASH
+Croacia,Europe,Southern Europe,First Class,CASH
+Zambia,Africa,East Africa,First Class,CASH
+Marruecos,Africa,North Africa,First Class,CASH
+Irán,Pacific Asia,South Asia,First Class,CASH
+Eslovaquia,Europe,Eastern Europe,First Class,CASH
+Qatar,Pacific Asia,West Asia,Second Class,CASH
+Azerbaiyán,Pacific Asia,West Asia,Second Class,CASH
+Mali,Africa,West Africa,Second Class,CASH
+Panamá,LATAM,Central America,Same Day,CASH
+Nueva Zelanda,Pacific Asia,Oceania,Same Day,CASH
+Sudán,Africa,North Africa,Same Day,CASH
+Irak,Pacific Asia,West Asia,Same Day,CASH
+Israel,Pacific Asia,West Asia,Same Day,CASH
+Honduras,LATAM,Central America,Same Day,CASH
+Camboya,Pacific Asia,Southeast Asia,Second Class,CASH
+Turkmenistán,Pacific Asia,Central Asia,Second Class,CASH
+Hungría,Europe,Eastern Europe,Second Class,CASH
+Lituania,Europe,Northern Europe,Second Class,CASH
+Vietnam,Pacific Asia,Southeast Asia,Second Class,CASH
+SudAfrica,Africa,Southern Africa,Second Class,CASH
+Israel,Pacific Asia,West Asia,Second Class,CASH
+Dinamarca,Europe,Northern Europe,Second Class,CASH
+Suecia,Europe,Northern Europe,Second Class,CASH
+Guatemala,LATAM,Central America,Same Day,CASH
+Finlandia,Europe,Northern Europe,Same Day,CASH
+Polonia,Europe,Eastern Europe,Same Day,CASH
+Costa de Marfil,Africa,West Africa,Same Day,CASH
+Gabón,Africa,Central Africa,Same Day,CASH
+Camerún,Africa,Central Africa,Same Day,CASH
+Argelia,Africa,North Africa,Same Day,CASH
+Somalia,Africa,East Africa,Standard Class,CASH
+Suazilandia,Africa,Southern Africa,Standard Class,CASH
+Ghana,Africa,West Africa,Standard Class,CASH
+Níger,Africa,West Africa,Standard Class,CASH
+Mozambique,Africa,East Africa,Standard Class,CASH
+Tanzania,Africa,East Africa,Standard Class,CASH
+Afganistán,Pacific Asia,South Asia,Standard Class,CASH
+Malasia,Pacific Asia,Southeast Asia,Standard Class,CASH
+Yemen,Pacific Asia,West Asia,Standard Class,CASH
+Uzbekistán,Pacific Asia,Central Asia,Standard Class,CASH
+Mongolia,Pacific Asia,Eastern Asia,Standard Class,CASH
+Estonia,Europe,Northern Europe,Standard Class,CASH
+Grecia,Europe,Southern Europe,Standard Class,CASH
+Martinica,LATAM,Caribbean,Standard Class,CASH
+Somalia,Africa,East Africa,Standard Class,DEBIT
+Irak,Pacific Asia,West Asia,Same Day,DEBIT
+Kirguistán,Pacific Asia,Central Asia,Same Day,DEBIT
+Nepal,Pacific Asia,South Asia,First Class,DEBIT
+Malasia,Pacific Asia,Southeast Asia,Second Class,PAYMENT
+República Centroafricana,Africa,Central Africa,First Class,PAYMENT
+Yemen,Pacific Asia,West Asia,Second Class,PAYMENT
+Mongolia,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Paraguay,LATAM,South America,Standard Class,PAYMENT
+Tailandia,Pacific Asia,Southeast Asia,Same Day,TRANSFER
+Kenia,Africa,East Africa,Same Day,TRANSFER
+Finlandia,Europe,Northern Europe,Second Class,TRANSFER
+Macedonia,Europe,Southern Europe,Second Class,TRANSFER
+Bosnia y Herzegovina,Europe,Southern Europe,Second Class,TRANSFER
+Barbados,LATAM,Caribbean,Second Class,TRANSFER
+Trinidad y Tobago,LATAM,Caribbean,Second Class,TRANSFER
+Costa de Marfil,Africa,West Africa,Same Day,TRANSFER
+Israel,Pacific Asia,West Asia,Same Day,TRANSFER
+Rumania,Europe,Eastern Europe,Same Day,TRANSFER
+República Checa,Europe,Eastern Europe,First Class,TRANSFER
+Bosnia y Herzegovina,Europe,Southern Europe,First Class,TRANSFER
+Emiratos Árabes Unidos,Pacific Asia,West Asia,First Class,TRANSFER
+Belice,LATAM,Central America,First Class,TRANSFER
+Liberia,Africa,West Africa,Standard Class,TRANSFER
+Gabón,Africa,Central Africa,Standard Class,TRANSFER
+Taiwán,Pacific Asia,Eastern Asia,Standard Class,TRANSFER
+Turkmenistán,Pacific Asia,Central Asia,Standard Class,TRANSFER
+Azerbaiyán,Pacific Asia,West Asia,Standard Class,TRANSFER
+Barbados,LATAM,Caribbean,Standard Class,TRANSFER
+Suecia,Europe,Northern Europe,Same Day,TRANSFER
+Pakistán,Pacific Asia,South Asia,Same Day,TRANSFER
+Trinidad y Tobago,LATAM,Caribbean,Same Day,TRANSFER
+Israel,Pacific Asia,West Asia,Second Class,TRANSFER
+Qatar,Pacific Asia,West Asia,Second Class,TRANSFER
+Jamaica,LATAM,Caribbean,Second Class,TRANSFER
+Singapur,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Ghana,Africa,West Africa,Same Day,TRANSFER
+Yibuti,Africa,East Africa,First Class,TRANSFER
+Israel,Pacific Asia,West Asia,First Class,TRANSFER
+Croacia,Europe,Southern Europe,First Class,TRANSFER
+Bolivia,LATAM,South America,First Class,TRANSFER
+Papúa Nueva Guinea,Pacific Asia,Oceania,Standard Class,TRANSFER
+Montenegro,Europe,Southern Europe,Standard Class,TRANSFER
+Turkmenistán,Pacific Asia,Central Asia,Standard Class,CASH
+Sáhara Occidental,Africa,West Africa,Standard Class,TRANSFER
+Chipre,Europe,Southern Europe,Standard Class,DEBIT
+Irlanda,Europe,Northern Europe,Same Day,CASH
+Azerbaiyán,Pacific Asia,West Asia,First Class,PAYMENT
+Benín,Africa,West Africa,First Class,PAYMENT
+Rumania,Europe,Eastern Europe,First Class,DEBIT
+Sudán,Africa,North Africa,First Class,TRANSFER
+Libia,Africa,North Africa,Second Class,DEBIT
+Angola,Africa,Central Africa,Second Class,CASH
+Mozambique,Africa,East Africa,Second Class,CASH
+Taiwán,Pacific Asia,Eastern Asia,Standard Class,PAYMENT
+Moldavia,Europe,Eastern Europe,First Class,DEBIT
+Paraguay,LATAM,South America,Second Class,PAYMENT
+Albania,Europe,Southern Europe,Second Class,DEBIT
+Guinea Ecuatorial,Africa,Central Africa,Second Class,DEBIT
+Hong Kong,Pacific Asia,Eastern Asia,Same Day,CASH
+Rusia,Europe,Eastern Europe,Same Day,CASH
+Irán,Pacific Asia,South Asia,Same Day,CASH
+Mongolia,Pacific Asia,Eastern Asia,Second Class,CASH
+Camerún,Africa,Central Africa,Second Class,CASH
+Barbados,LATAM,Caribbean,Second Class,CASH
+Pakistán,Pacific Asia,South Asia,Second Class,CASH
+Tanzania,Africa,East Africa,Same Day,CASH
+Afganistán,Pacific Asia,South Asia,First Class,CASH
+Malasia,Pacific Asia,Southeast Asia,First Class,CASH
+Libia,Africa,North Africa,First Class,CASH
+Senegal,Africa,West Africa,First Class,CASH
+Hungría,Europe,Eastern Europe,First Class,CASH
+Suiza,Europe,Western Europe,First Class,CASH
+Haití,LATAM,Caribbean,First Class,CASH
+Líbano,Pacific Asia,West Asia,Standard Class,CASH
+Camboya,Pacific Asia,Southeast Asia,Standard Class,CASH
+Sri Lanka,Pacific Asia,South Asia,Standard Class,CASH
+Yibuti,Africa,East Africa,Standard Class,CASH
+Lituania,Europe,Northern Europe,Standard Class,CASH
+Uruguay,LATAM,South America,Standard Class,CASH
+Paraguay,LATAM,South America,Standard Class,CASH
+Afganistán,Pacific Asia,South Asia,Second Class,TRANSFER
+Yemen,Pacific Asia,West Asia,Second Class,TRANSFER
+Azerbaiyán,Pacific Asia,West Asia,Same Day,TRANSFER
+Bolivia,LATAM,South America,Same Day,TRANSFER
+Tanzania,Africa,East Africa,Second Class,TRANSFER
+Zambia,Africa,East Africa,First Class,TRANSFER
+Yemen,Pacific Asia,West Asia,First Class,TRANSFER
+Gabón,Africa,Central Africa,First Class,TRANSFER
+Estonia,Europe,Northern Europe,First Class,TRANSFER
+Jamaica,LATAM,Caribbean,First Class,TRANSFER
+Líbano,Pacific Asia,West Asia,Standard Class,TRANSFER
+Sri Lanka,Pacific Asia,South Asia,Standard Class,TRANSFER
+Lituania,Europe,Northern Europe,Second Class,TRANSFER
+Camboya,Pacific Asia,Southeast Asia,Second Class,TRANSFER
+Guinea-Bissau,Africa,West Africa,Second Class,TRANSFER
+Canada,USCA,Canada,Same Day,TRANSFER
+Camerún,Africa,Central Africa,Same Day,TRANSFER
+Madagascar,Africa,East Africa,Same Day,TRANSFER
+Irlanda,Europe,Northern Europe,Same Day,TRANSFER
+Myanmar (Birmania),Pacific Asia,Southeast Asia,First Class,TRANSFER
+Siria,Pacific Asia,West Asia,First Class,TRANSFER
+Sudán del Sur,Africa,East Africa,First Class,TRANSFER
+Uzbekistán,Pacific Asia,Central Asia,First Class,TRANSFER
+Lituania,Europe,Northern Europe,First Class,TRANSFER
+Kuwait,Pacific Asia,West Asia,Standard Class,TRANSFER
+Costa Rica,LATAM,Central America,Standard Class,TRANSFER
+Japón,Pacific Asia,Eastern Asia,Same Day,PAYMENT
+Polonia,Europe,Eastern Europe,Same Day,PAYMENT
+Paraguay,LATAM,South America,Same Day,PAYMENT
+Taiwán,Pacific Asia,Eastern Asia,Second Class,PAYMENT
+Camerún,Africa,Central Africa,Second Class,PAYMENT
+Libia,Africa,North Africa,Second Class,PAYMENT
+República Centroafricana,Africa,Central Africa,Second Class,PAYMENT
+Ruanda,Africa,East Africa,Second Class,PAYMENT
+Haití,LATAM,Caribbean,Same Day,PAYMENT
+Siria,Pacific Asia,West Asia,Same Day,PAYMENT
+Zambia,Africa,East Africa,First Class,PAYMENT
+Camerún,Africa,Central Africa,First Class,PAYMENT
+Madagascar,Africa,East Africa,First Class,PAYMENT
+Somalia,Africa,East Africa,First Class,PAYMENT
+Costa de Marfil,Africa,West Africa,First Class,PAYMENT
+Uzbekistán,Pacific Asia,Central Asia,First Class,PAYMENT
+Guyana,LATAM,South America,First Class,PAYMENT
+Lesoto,Africa,Southern Africa,Standard Class,PAYMENT
+Liberia,Africa,West Africa,Standard Class,PAYMENT
+Nepal,Pacific Asia,South Asia,Standard Class,PAYMENT
+Moldavia,Europe,Eastern Europe,Standard Class,PAYMENT
+Malasia,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Argelia,Africa,North Africa,Same Day,DEBIT
+Mozambique,Africa,East Africa,Same Day,DEBIT
+Arabia Saudí,Pacific Asia,West Asia,Same Day,DEBIT
+Kenia,Africa,East Africa,Same Day,DEBIT
+Croacia,Europe,Southern Europe,Same Day,DEBIT
+Hungría,Europe,Eastern Europe,Same Day,DEBIT
+Luxemburgo,Europe,Western Europe,Second Class,DEBIT
+Eslovenia,Europe,Southern Europe,Second Class,DEBIT
+Turkmenistán,Pacific Asia,Central Asia,Second Class,DEBIT
+Bangladés,Pacific Asia,South Asia,Same Day,DEBIT
+Zambia,Africa,East Africa,Same Day,DEBIT
+Eslovaquia,Europe,Eastern Europe,Same Day,DEBIT
+Somalia,Africa,East Africa,Same Day,DEBIT
+Namibia,Africa,Southern Africa,Same Day,DEBIT
+Túnez,Africa,North Africa,Second Class,DEBIT
+Qatar,Pacific Asia,West Asia,First Class,DEBIT
+Hong Kong,Pacific Asia,Eastern Asia,Standard Class,DEBIT
+Sri Lanka,Pacific Asia,South Asia,Standard Class,DEBIT
+Costa Rica,LATAM,Central America,Standard Class,DEBIT
+Belice,LATAM,Central America,Standard Class,DEBIT
+Gabón,Africa,Central Africa,Standard Class,DEBIT
+Emiratos Árabes Unidos,Pacific Asia,West Asia,Standard Class,DEBIT
+Dinamarca,Europe,Northern Europe,Same Day,DEBIT
+Singapur,Pacific Asia,Southeast Asia,Same Day,DEBIT
+Bulgaria,Europe,Eastern Europe,Same Day,DEBIT
+Eslovenia,Europe,Southern Europe,Same Day,DEBIT
+Ruanda,Africa,East Africa,Second Class,DEBIT
+Senegal,Africa,West Africa,First Class,DEBIT
+Guinea,Africa,West Africa,First Class,DEBIT
+Kazajistán,Pacific Asia,Central Asia,First Class,DEBIT
+Trinidad y Tobago,LATAM,Caribbean,First Class,DEBIT
+Jamaica,LATAM,Caribbean,Second Class,PAYMENT
+Finlandia,Europe,Northern Europe,Second Class,PAYMENT
+Liberia,Africa,West Africa,Same Day,PAYMENT
+Azerbaiyán,Pacific Asia,West Asia,Same Day,PAYMENT
+Arabia Saudí,Pacific Asia,West Asia,Same Day,PAYMENT
+Etiopía,Africa,East Africa,First Class,PAYMENT
+Sierra Leona,Africa,West Africa,First Class,PAYMENT
+Mauritania,Africa,West Africa,Standard Class,PAYMENT
+Uruguay,LATAM,South America,Second Class,CASH
+Bosnia y Herzegovina,Europe,Southern Europe,Second Class,CASH
+Guadalupe,LATAM,Caribbean,Second Class,CASH
+Bélgica,Europe,Western Europe,Same Day,CASH
+Myanmar (Birmania),Pacific Asia,Southeast Asia,Same Day,CASH
+Croacia,Europe,Southern Europe,Second Class,CASH
+Rumania,Europe,Eastern Europe,First Class,CASH
+Dinamarca,Europe,Northern Europe,First Class,CASH
+Etiopía,Africa,East Africa,Second Class,DEBIT
+Nepal,Pacific Asia,South Asia,Second Class,DEBIT
+República Checa,Europe,Eastern Europe,Second Class,DEBIT
+Zimbabue,Africa,East Africa,Same Day,PAYMENT
+Martinica,LATAM,Caribbean,First Class,PAYMENT
+Gabón,Africa,Central Africa,Standard Class,PAYMENT
+Libia,Africa,North Africa,Same Day,TRANSFER
+Bosnia y Herzegovina,Europe,Southern Europe,Same Day,TRANSFER
+Afganistán,Pacific Asia,South Asia,First Class,TRANSFER
+Ucrania,Europe,Eastern Europe,Same Day,TRANSFER
+Ghana,Africa,West Africa,First Class,TRANSFER
+,,,,
