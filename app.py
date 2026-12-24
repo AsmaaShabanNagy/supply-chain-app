@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 model = joblib.load("late_delivery_model.pkl")
-opt = pd.read_csv("options.csv")
+opt = pd.read_csv("options.csv").dropna()
 
 st.title("Late Delivery Prediction")
 
